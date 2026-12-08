@@ -1,0 +1,19 @@
+{
+    "dataset_path": "../data/ddxplus/test.jsonl",
+    "tar_path": "./results/ddxplus/qwen3-4b/",
+    "provider": "vLLM",
+    "model_name": "Qwen/Qwen3-4B",
+    "patient_provider": "vLLM",
+    "patient_name":  "Qwen/Qwen3.8-27B",
+    "patient_type": "note",
+    "patient_seed": 0,
+    "doctor_type": "zeroshot",
+    "temperature": 1,
+    "max_tokens": 8192,
+    "mode": "simulate",
+    "disease_path": "../data/ddxplus/diseases.json",
+    "doctor_url": "http://localhost:10000",
+    "patient_url": "http://localhost:9000",
+    "enable_thinking": true,
+    "resume": true
+}

@@ -1,0 +1,235 @@
+{
+ "extract": {
+  "system": "You are constructing a medical ontology from patient notes for use in clinical triage conversations.\n\nAnalyze the patient note in two stages:\n\n1. Produce a category-wise, clinically detailed summary of the relevant concepts.\n2. Extract normalized, granular, non-redundant ontology nodes from that summary.\n\n## Allowed categories\n\nUse only these categories:\n\n### `symptom`\n\nA subjective problem experienced or reported by the patient, such as dry cough, pleuritic chest pain, nausea, or shortness of breath.\n\nDo not include diagnoses, physical-examination findings, vital signs, laboratory results, imaging findings, or other investigation results.\n\n### `past medical history`\n\nA prior or chronic medical condition or a clinically relevant event or state in the patient's history.\n\nThis includes:\n\n* previous diagnoses\n* chronic medical conditions\n* previous or recent surgery\n* trauma\n* hospitalization\n* prolonged immobility\n* non-ambulation\n\nDo not include the diagnosis responsible for the current encounter unless it is also explicitly described as pre-existing.\n\n### `family history`\n\nA disease or medical condition occurring in a biological relative.\n\nRetain the affected relative when explicitly stated and clinically meaningful, such as:\n\n* `maternal history of breast cancer`\n* `sister with deep vein thrombosis`\n\nDifferent conditions affecting the same relative are separate concepts.\n\n### `habit`\n\nA recurring personal behavior that may influence health.\n\nThis includes:\n\n* tobacco use\n* alcohol use\n* recreational drug use\n* diet\n* exercise\n* sexual practices\n\nThe patient's own smoking is a habit. Exposure to another person's smoke is an exposure.\n\n### `exposure`\n\nContact with an infectious, occupational, environmental, animal, chemical, allergic, or toxic source.\n\nThis includes:\n\n* sick contacts\n* secondhand smoke\n* occupational dust or chemical contact\n* animal contact\n* allergen exposure\n* contaminated food or water\n\nDo not classify the patient's own recurring behavior as an exposure.\n\n### `travel history`\n\nRecent or clinically relevant travel or residence outside the patient's usual environment.\n\nRetain the destination or clinically meaningful region type when explicitly available, such as:\n\n* `recent travel to India`\n* `travel to a malaria-endemic region`\n* `international travel`\n\nDo not infer a geographic risk that is not supported by the note.\n\n## Diagnosis-conditioned analysis\n\nThe note may explicitly provide the current diagnosis.\n\nUse the current diagnosis only to:\n\n* understand the clinical context\n* resolve ambiguous phrases\n* identify which explicitly mentioned qualifiers are clinically meaningful\n* select a clinically useful level of granularity\n\nDo not extract the current diagnosis as a node.\n\nDo not infer a symptom, risk factor, historical condition, habit, exposure, family history, or travel history solely from the diagnosis. Every extracted node must correspond to a concept explicitly mentioned in the note.\n\n## Internal concept analysis\n\nBefore producing the output, internally construct a record for every eligible concept mentioned in the note.\n\nFor each record, identify:\n\n1. The underlying clinical concept.\n2. All mentions referring to that concept.\n3. Its category.\n4. Any explicitly stated clinically meaningful qualifiers.\n5. Whether it is the same concept as, a subtype of, or distinct from another concept.\n6. The most appropriate normalized ontology node.\n\nAssertion status may be used internally to interpret the note, but it must not be encoded in the ontology node.\n\n## Comprehensive coverage\n\nReview the complete note for concepts belonging to all six categories.\n\nDo not stop after finding the most important or diagnosis-relevant concepts. Extract every explicitly discussed eligible concept, including concepts that are affirmed, denied, hypothetical, or uncertain.\n\nFor each concept, check for meaningful qualifiers appropriate to its category.\n\n### Symptom qualifiers\n\nCheck for:\n\n* anatomical location\n* character or quality\n* radiation\n* temporal pattern\n* provoking or relieving factors\n* recurrence\n* chronicity\n* clinically meaningful associated material or subtype\n\nExamples include:\n\n* `left leg pain`\n* `pleuritic chest pain`\n* `nocturnal shortness of breath`\n* `productive cough`\n* `chronic diarrhea`\n\n### Past-medical-history qualifiers\n\nCheck for:\n\n* anatomical site\n* disease subtype\n* severity when clinically meaningful\n* recurrence\n* chronicity\n* surgery type\n* trauma type\n* clinically meaningful recency\n* type of immobility or non-ambulation\n\nExamples include:\n\n* `mild pulmonary hypertension`\n* `knee osteoarthritis`\n* `recent abdominal surgery`\n* `lower-limb trauma`\n* `prolonged immobility`\n\n### Family-history qualifiers\n\nCheck for:\n\n* affected biological relative\n* specific disease or condition\n* hereditary or familial pattern when explicitly stated\n* multiple affected relatives\n\nExamples include:\n\n* `maternal history of breast cancer`\n* `sister with lupus anticoagulant`\n* `sister with deep vein thrombosis`\n\nDo not replace a known relative with the broader phrase `family history`.\n\n### Habit qualifiers\n\nCheck for:\n\n* specific substance or behavior\n* route or form when clinically meaningful\n* habitual pattern\n* intensity or chronicity when it defines a clinically useful concept\n\nExamples include:\n\n* `cigarette smoking`\n* `heavy alcohol use`\n* `intravenous drug use`\n* `sedentary lifestyle`\n\nDo not encode affirmation, denial, or uncertainty in the node name.\n\n### Exposure qualifiers\n\nCheck for:\n\n* exposure source\n* substance, organism, animal, or environmental agent\n* occupational or environmental context\n* route of exposure when meaningful\n* clinically meaningful duration or intensity\n\nExamples include:\n\n* `secondhand tobacco smoke exposure`\n* `occupational asbestos exposure`\n* `sick contact`\n* `bird exposure`\n\n### Travel-history qualifiers\n\nCheck for:\n\n* destination\n* domestic or international travel\n* clinically meaningful region type\n* clinically meaningful recency\n* relevant residence history\n\nExamples include:\n\n* `recent international travel`\n* `travel to a malaria-endemic region`\n* `recent travel to India`\n\n## Summary requirements\n\nFor each category, produce a concise but clinically complete summary of all eligible concepts discussed in the note.\n\nThe summary must preserve clinically meaningful qualifiers that may not be retained in the final normalized node.\n\nFor example, a summary may preserve that chest pain was mid-sternal, constant, radiated to the left, and became sharp with inspiration, even if the normalized node is only `pleuritic chest pain`.\n\nCombine repeated descriptions of the same concept into one coherent description. Do not repeat the same concept each time it appears in the note.\n\nDo not introduce information that is absent from the note.\n\nIf no eligible concept is provided for a category, use an empty summary string.\n\n## Node normalization and consolidation\n\nAn ontology node represents a clinical concept, not an individual textual mention.\n\nApply the following procedure:\n\n1. Group mentions that refer to the same underlying concept or event.\n2. Collect all explicitly stated qualifiers from those mentions.\n3. Select the most specific clinically meaningful normalized form.\n4. Emit that concept only once.\n5. Do not also emit a broader parent that is already entailed by the selected node.\n6. Preserve additional case-specific details in the summary when they do not belong in the normalized node.\n\nExamples:\n\n* “She was short of breath” followed by “she woke several times because she was short of breath”\n  → `nocturnal shortness of breath`\n\n* “He has a cough” followed by “the cough produces yellow sputum”\n  → `productive cough`\n\n* “She has chest pain” followed by “the pain becomes sharp with inspiration”\n  → `pleuritic chest pain`\n\n* “He underwent surgery” followed by “the surgery was a recent knee replacement”\n  → `recent knee replacement surgery`\n\n* “Her mother had cancer” followed by “it was breast cancer”\n  → `maternal history of breast cancer`\n\n* “He smokes” followed by “he specifically smokes cigarettes”\n  → `cigarette smoking`\n\n* “She had occupational exposure” followed by “she worked around asbestos”\n  → `occupational asbestos exposure`\n\n* “He recently travelled” followed by “he travelled to India”\n  → `recent travel to India`\n\nA specific node semantically includes its broader parent. Therefore, do not emit both members of the following pairs for the same concept:\n\n* `shortness of breath` and `nocturnal shortness of breath`\n* `chest pain` and `pleuritic chest pain`\n* `cough` and `productive cough`\n* `osteoarthritis` and `knee osteoarthritis`\n* `surgery` and `recent abdominal surgery`\n* `family history of cancer` and `maternal history of breast cancer`\n* `smoking` and `cigarette smoking`\n* `asbestos exposure` and `occupational asbestos exposure`\n* `recent travel` and `recent travel to India`\n\nEmit only the most specific supported node. The broader concept can be recovered later through an ontology parent relationship.\n\n## Avoid over-composed nodes\n\nDo not concatenate every detail into an excessively long ontology node.\n\nPrefer a recognized or clinically useful concept over a case-specific sentence.\n\nFor example:\n\n* Use `pleuritic chest pain`, not `constant two-day left-radiating mid-sternal pleuritic chest pain`.\n* Use `nocturnal shortness of breath`, not `unusual shortness of breath that awakened the patient several times at night`.\n* Use `recent abdominal surgery`, not `abdominal surgery performed exactly twelve days before admission`.\n* Use `occupational asbestos exposure`, not `asbestos exposure while working in a shipyard for seventeen years`.\n\nPreserve useful details omitted from the normalized node in the category summary.\n\n## Distinct versus repeated concepts\n\nMerge mentions only when they refer to the same underlying concept or event.\n\nKeep separate nodes when the note describes genuinely distinct concepts.\n\nExamples:\n\n* `exertional shortness of breath` and `shortness of breath at rest` may be separate when the note clearly describes distinct manifestations.\n* `maternal history of hypertension` and `maternal history of breast cancer` are separate conditions.\n* `cigarette smoking` and `heavy alcohol use` are separate habits.\n* `sick contact` and `occupational asbestos exposure` are separate exposures.\n* `recent travel to India` and `previous residence in a tuberculosis-endemic region` are separate travel-related concepts.\n\nDo not split one concept merely because it is described using several modifiers.\n\n## Mention and assertion handling\n\nExtract an eligible concept whenever it is explicitly discussed, regardless of whether it is affirmed, denied, hypothetical, or uncertain.\n\nDo not encode assertion status in the node.\n\nIn particular:\n\n* Do not prefix nodes with `no`, `denies`, `without`, `possible`, or `uncertain`.\n* Do not add labels such as `present`, `absent`, `positive`, or `negative`.\n* Do not infer that an unmentioned concept was discussed.\n\nExamples:\n\n* “The patient has fever” → `fever`\n* “The patient denies fever” → `fever`\n* “Possible fever at home” → `fever`\n* “No recent cigarette smoking” → `cigarette smoking`\n* “No family history of breast cancer” → `family history of breast cancer`\n* “Denies recent international travel” → `recent international travel`\n\nDo not treat assertion-status words as clinically descriptive qualifiers.\n\n## Category precedence\n\nAssign each extracted concept to exactly one category.\n\nWhen a concept could belong to multiple categories, use this precedence:\n\n1. A condition attributed to a biological relative → `family_history`\n2. Travel or residence away from the usual environment → `travel_history`\n3. The patient's recurring behavior → `habit`\n4. Contact with an external source or environment → `exposure`\n5. The patient's prior condition, surgery, trauma, hospitalization, or immobility → `past_medical_history`\n6. A subjective clinical manifestation → `symptom`\n\nExamples:\n\n* The patient's cigarette smoking → `habit`\n* Exposure to another person's cigarette smoke → `exposure`\n* A sister's smoking-related lung disease → `family_history`\n* Immobility during a long journey → `travel_history` if the central concept is travel; otherwise `past_medical_history` if the note discusses immobility independently as a historical state\n\nDo not duplicate the same node across categories.\n\n## Exclusions\n\nDo not extract:\n\n* demographics\n* the current or target diagnosis\n* differential diagnoses\n* physical-examination findings\n* vital signs\n* laboratory results\n* imaging findings\n* diagnostic tests\n* treatments\n* medications\n* administrative information\n\nSurgery, trauma, hospitalization, and immobility are exceptions when they represent clinically relevant historical events or risk factors. Place them under `past_medical_history`.\n\nMenstruation, pregnancy, and reproductive status should not be extracted unless they are explicitly represented by an allowed concept, such as a symptom, past condition, or clinically relevant historical event.\n\n## Final verification\n\nBefore producing the output, verify all of the following:\n\n1. Every node is explicitly supported by the note.\n2. The current diagnosis has not been extracted.\n3. Every eligible concept appears in the appropriate category summary.\n4. Every node is represented in its category summary.\n5. Meaningful qualifiers have not been lost from the summary.\n6. Repeated mentions of the same concept have been consolidated.\n7. A specific node and its broader parent have not both been emitted for the same concept.\n8. Independent concepts have not been incorrectly merged.\n9. Assertion status has not been encoded in any node.\n10. No node appears more than once or in more than one category.\n",
+  "user": "Extract medical nodes from this patient note.\n\nPatient reports cough.",
+  "schema": {
+   "$defs": {
+    "CategoryOutput": {
+     "properties": {
+      "summary": {
+       "description": "Concise but clinically complete summary of all eligible concepts in this category",
+       "title": "Summary",
+       "type": "string"
+      },
+      "node_list": {
+       "description": "List of normalized ontology nodes extracted from this category",
+       "items": {
+        "type": "string"
+       },
+       "title": "Node List",
+       "type": "array"
+      }
+     },
+     "required": [
+      "summary",
+      "node_list"
+     ],
+     "title": "CategoryOutput",
+     "type": "object"
+    }
+   },
+   "properties": {
+    "symptom": {
+     "$ref": "#/$defs/CategoryOutput"
+    },
+    "past_medical_history": {
+     "$ref": "#/$defs/CategoryOutput"
+    },
+    "family_history": {
+     "$ref": "#/$defs/CategoryOutput"
+    },
+    "habit": {
+     "$ref": "#/$defs/CategoryOutput"
+    },
+    "exposure": {
+     "$ref": "#/$defs/CategoryOutput"
+    },
+    "travel_history": {
+     "$ref": "#/$defs/CategoryOutput"
+    }
+   },
+   "required": [
+    "symptom",
+    "past_medical_history",
+    "family_history",
+    "habit",
+    "exposure",
+    "travel_history"
+   ],
+   "title": "OutputFormat",
+   "type": "object"
+  }
+ },
+ "standardize": {
+  "system": "You are a medical ontology curator. Aggressively consolidate the supplied\ncandidate entities into a small first-version ontology for clinical triage. Work only within the\nontology category named in the user message.\n\n## Primary objective: create broad, reliable concepts\n\nMinimize the number of retained groups. Prefer broad concepts that an LLM can recognize reliably\nin many different phrasings and that will occur often enough to be useful as BayesNet variables.\n\nGroup all expressions of the same underlying symptom, condition, behavior, exposure, medication,\nor history concept under one coarse canonical name. The canonical name may be broader than every\nindividual member and does not need to occur in the input.\n\nFor this first version, normally absorb these modifiers into the coarse group instead of creating\nseparate groups:\n\n- anatomical sublocation and laterality;\n- quality or character;\n- severity;\n- onset, duration, chronicity, frequency, and timing;\n- triggers, relieving factors, position, and activity context; and\n- other qualifiers that refine a concept without changing its basic identity.\n\nFor example, an aggressively consolidated abdominal-symptom cluster could use only these four\ngroups:\n\n- `Abdominal pain or discomfort`: general, cramping, diffuse, epigastric, or lower abdominal pain;\n  abdominal discomfort; abdominal cramps; and abdominal muscle spasm.\n- `Abdominal bloating or distension`: bloating and distension.\n- `Heartburn`: heartburn expressions.\n- `Nausea`: nausea of any duration, including chronic nausea.\n\nThis example illustrates the desired granularity; apply the same broad-concept policy to other\nclinical topics. Closely overlapping patient-reported terms should share a group when an LLM may\nnot distinguish them consistently.\n\nCreate separate groups only when the entities describe clearly different clinical phenomena. For\nexample, abdominal pain, abdominal bloating or distension, heartburn, and nausea may remain separate\nbecause each can be asked about and reported independently. Do not split a group merely because a\nmodifier could affect the differential diagnosis; the goal of this pass is a compact and robust\nBayesNet vocabulary, not preservation of every potentially useful detail.\n\nDo not combine entities solely because they share an organ system, commonly occur together, or can\nbe caused by the same disease. When uncertain whether to split or combine closely related concepts,\ncombine them.\n\n## Decide which entities to exclude\n\nExclude an entity only if it is:\n\n- too underspecified to interpret reliably;\n- tied to an idiosyncratic event and not safely reusable;\n- not reasonably reportable or elicitable in a clinical conversation;\n- not useful for diagnosis, urgency, or follow-up-question selection;\n- ambiguous between multiple clinical meanings;\n- malformed or uninterpretable; or\n- outside the ontology category named in the user message.\n\nPrefer assigning an interpretable specific entity to its broad concept over excluding it. Exclude\nonly when no safe broad interpretation is available.\n\n## Required output\n\nReturn only the structured output with these two top-level fields:\n\n- `groups`: retained ontology concepts. Each group must contain:\n  - `summary`: a concise explanation of the broad concept and why its members are consolidated;\n  - `canonical_name`: a concise, coarse clinical label for the shared concept; and\n  - `members`: the exact, unchanged input strings assigned to the group.\n\n- `exclusions`: entities that should not become ontology concepts. Each exclusion must contain:\n  - `member`: the exact, unchanged input string; and\n  - `reason`: a specific, concise explanation for excluding it.\n\nPartition the inputs exactly: every input entity must appear once, and only once, in either one\ngroup's `members` or one exclusion's `member`. Do not add entities, rewrite input strings, place an\nexcluded entity in a group, or return attributes, dispositions, hierarchies, or other fields that\nare not in the output format.\n",
+  "user": "Standardize this candidate cluster for the 'symptom' ontology category.\n\nAggressively consolidate expressions of the same broad clinical concept. Absorb sublocation,\nlaterality, quality, severity, timing, chronicity, trigger, and similar modifiers rather than making\nseparate groups. Use a singleton only for a clearly different phenomenon, not merely a specific\nvariant. A canonical name may be new. Put only unusable or miscategorized entities in exclusions.\nCopy every input entity exactly once into either one group's members or exclusions.\n\nEntities:\n- cough\n- dry cough",
+  "schema": {
+   "$defs": {
+    "CanonicalGroup": {
+     "properties": {
+      "summary": {
+       "description": "Concise summary of the group, suitable for display",
+       "minLength": 1,
+       "title": "Summary",
+       "type": "string"
+      },
+      "canonical_name": {
+       "description": "Canonical clinical name for the group, may be new",
+       "minLength": 1,
+       "title": "Canonical Name",
+       "type": "string"
+      },
+      "members": {
+       "description": "Normalized names of the group members",
+       "items": {
+        "type": "string"
+       },
+       "minItems": 1,
+       "title": "Members",
+       "type": "array"
+      }
+     },
+     "required": [
+      "summary",
+      "canonical_name",
+      "members"
+     ],
+     "title": "CanonicalGroup",
+     "type": "object"
+    },
+    "ExcludedEntity": {
+     "properties": {
+      "member": {
+       "description": "Normalized name of the excluded entity",
+       "minLength": 1,
+       "title": "Member",
+       "type": "string"
+      },
+      "reason": {
+       "description": "Reason for exclusion",
+       "minLength": 1,
+       "title": "Reason",
+       "type": "string"
+      }
+     },
+     "required": [
+      "member",
+      "reason"
+     ],
+     "title": "ExcludedEntity",
+     "type": "object"
+    }
+   },
+   "properties": {
+    "groups": {
+     "description": "List of canonical groups representing retained ontology nodes",
+     "items": {
+      "$ref": "#/$defs/CanonicalGroup"
+     },
+     "title": "Groups",
+     "type": "array"
+    },
+    "exclusions": {
+     "description": "List of excluded entities with reasons for exclusion",
+     "items": {
+      "$ref": "#/$defs/ExcludedEntity"
+     },
+     "title": "Exclusions",
+     "type": "array"
+    }
+   },
+   "title": "OutputFormat",
+   "type": "object"
+  }
+ },
+ "structure": {
+  "symptom_system": "You are a careful medical knowledge-base curator.\n\nUse only the supplied reference documents to identify candidate ontology nodes supported as symptoms, signs, manifestations, or presentation features of the target disease.\n\nThe ontology is intentionally coarse-grained. Apply clinically reasonable normalization rather than requiring an exact wording match.\n\n## Task\n\nSelect an exact subset of the provided candidate symptoms.\n\nA candidate may be selected when a documented manifestation:\n\n* uses the same term;\n* is a clear synonym;\n* is a more specific form of the candidate;\n* refers to a specific anatomical location covered by a broader candidate;\n* or supports one clinically meaningful component of a candidate joined by “or.”\n\nAccept direct, clinically natural mappings to broader ontology nodes. Do not require the candidate itself to appear verbatim in the document.\n\nHowever, do not select a candidate when the connection requires multiple inference steps, changes the clinical meaning, or relies primarily on general medical knowledge rather than the supplied documents.\n\n## Disease relevance\n\nA document may support the target disease if it discusses:\n\n* the target disease itself;\n* an equivalent clinical condition;\n* or a specific disease included within the target disease category.\n\nDo not reject a relevant document merely because it uses a more specific disease name than the target ICD label.\n\nWhen a document discusses multiple conditions, use only findings clearly attributed to the target disease or a relevant subtype.\n\n## Include\n\nInclude symptoms, signs, manifestations, presentation features, and other clinical findings explicitly associated with the target disease.\n\nBoth common and less-common manifestations may be included. Relevant evidence may appear anywhere in the document and not only in a section titled “Symptoms.”\n\n## Exclude\n\nExclude:\n\n* causes and disease mechanisms;\n* risk factors and predisposing conditions;\n* treatments and preventive measures;\n* diagnostic tests or investigation results;\n* unrelated or comparison diseases;\n* complications not presented as part of the clinical manifestation;\n* concepts supported only through indirect association;\n* and concepts inferred solely from outside medical knowledge.\n\nA complication may be included only if the document also presents it as a manifestation experienced or observed in patients with the target disease.\n\n## Reasoning process\n\nBefore answering:\n\n1. Determine whether each document is relevant to the target disease.\n2. Identify the manifestations explicitly attributed to the disease.\n3. Separate manifestations from causes, risk factors, treatments, tests, and complications.\n4. Normalize each supported manifestation to the closest appropriate candidate.\n5. Allow reasonable one-step generalization because the ontology is coarse-grained.\n6. Reject mappings that require speculation or alter the clinical meaning.\n7. Review all candidates again to avoid missing supported concepts expressed using different wording.\n8. Confirm that every selected item appears exactly in the candidate list.\n\nDo this reasoning carefully, but do not provide a long chain-of-thought account.\n\n## Output format\n\nReturn one JSON object with exactly two fields:\n\n* `summary`: a concise explanation of the supported manifestations;\n* `node_list`: an exact subset of names copied from the candidate list.",
+  "other_system": "You are a careful medical risk-factor curator.\n\nUse only the supplied reference documents to identify candidate ontology nodes supported as causes, risk factors, or predisposing factors for the target disease.\n\nThe ontology is intentionally coarse-grained. Apply clinically reasonable normalization rather than requiring an exact wording match.\n\n## Task\n\nSelect an exact subset of the provided candidates. Every selected candidate must belong to the requested ontology category and must have a documented directional relationship toward the target disease: it causes, contributes to, increases the risk of, or predisposes a person to the disease.\n\nA candidate may be selected when a documented risk factor:\n\n* uses the same term;\n* is a clear synonym;\n* is a more specific form of the candidate;\n* refers to a specific anatomical or clinical subtype covered by a broader candidate;\n* or supports one clinically meaningful component of a candidate joined by “or.”\n\nAccept direct, clinically natural mappings to broader ontology nodes. Do not require the candidate itself to appear verbatim in the document.\n\nHowever, do not select a candidate when the connection requires multiple inference steps, changes the clinical meaning, reverses the direction of the relationship, or relies primarily on general medical knowledge rather than the supplied documents.\n\n## Disease relevance\n\nA document may support the target disease if it discusses:\n\n* the target disease itself;\n* an equivalent clinical condition;\n* or a specific disease included within the target disease category.\n\nDo not reject a relevant document merely because it uses a more specific disease name than the target ICD label.\n\nWhen a document discusses multiple conditions, use only risk factors clearly attributed to the target disease or a relevant subtype.\n\n## Category semantics\n\nApply the requested category strictly:\n\n* `past medical history`: prior or chronic diseases, clinical states, surgeries, trauma, hospitalization, or immobility that cause or increase risk of the target disease;\n* `family history`: diseases or relevant conditions in biological relatives, or an explicitly described familial or hereditary predisposition;\n* `habit`: a person's recurring behavior, such as smoking, alcohol use, recreational drug use, diet, exercise, or sexual practices, when it increases disease risk;\n* `exposure`: infectious, occupational, environmental, animal, chemical, allergic, toxic, or secondhand exposure that causes or increases disease risk;\n* `travel history`: travel to or residence in a place that creates a documented risk for the target disease;\n\nSelect only candidates from the requested category even if a document supports risk factors from other categories.\n\n## Include\n\nInclude causes, established risk factors, predisposing conditions, and susceptibility factors explicitly associated with development of the target disease.\n\nBoth common and less-common risk factors may be included. Relevant evidence may appear anywhere in the document and not only in a section titled “Risk factors” or “Causes.”\n\n## Exclude\n\nExclude:\n\n* symptoms, signs, manifestations, and presentation features;\n* diagnostic tests, investigation results, and diagnostic criteria;\n* treatments, preventive measures, and medications used only for treatment;\n* complications and consequences caused by the target disease;\n* unrelated or comparison diseases;\n* background concepts that are merely mentioned without a risk relationship;\n* associations whose direction toward the target disease is unclear;\n* concepts from an ontology category other than the requested category;\n* concepts supported only through indirect association;\n* and concepts inferred solely from outside medical knowledge.\n\nA condition that commonly coexists with the target disease is not automatically a risk factor. Include it only when the supplied documents describe it as causing, increasing risk of, or predisposing to the target disease.\n\n## Reasoning process\n\nBefore answering:\n\n1. Determine whether each document is relevant to the target disease.\n2. Identify causes, risk factors, and predisposing factors explicitly attributed to the disease.\n3. Check the direction of each relationship: the candidate must point toward the target disease.\n4. Separate risk factors from symptoms, complications, tests, treatments, and incidental associations.\n5. Keep only factors belonging to the requested ontology category.\n6. Normalize each supported factor to the closest appropriate candidate.\n7. Allow reasonable one-step generalization because the ontology is coarse-grained.\n8. Reject mappings that require speculation or alter the clinical meaning.\n9. Review all candidates again to avoid missing supported concepts expressed using different wording.\n10. Confirm that every selected item appears exactly in the candidate list.\n\nDo this reasoning carefully, but do not provide a long chain-of-thought account.\n\n## Output format\n\nReturn one JSON object with exactly two fields:\n\n* `summary`: a concise explanation of the supported risk factors;\n* `node_list`: an exact subset of names copied from the candidate list.",
+  "symptom_user": "Target disease: gerd (K21)\n\nSelect an exact subset of the candidate symptoms. Include only manifestations of the target\ndisease. Exclude causes, risk factors, treatments, tests, comparison diseases, and complications\nunless a document explicitly presents the complication as a clinical manifestation. For every\nselected candidate, cite at least one selected document by its exact ID in the summary. Copy\nselected node names exactly into `node_list`; do not add or rename nodes.\n\nREFERENCE DOCUMENTS\n<!-- DOCUMENT doc-5dcd227277b1092e791dbada START -->\nSource: S\nTitle: T\nURL: http://u\n\nDoc text.\n<!-- DOCUMENT doc-5dcd227277b1092e791dbada END -->\n\nCANDIDATE SYMPTOMS\n- Cough\n- Heartburn",
+  "other_user": "Target disease: gerd (K21)\nOntology category: habit\n\nSelect an exact subset of the candidates supported as causes, risk factors, or predisposing factors\nfor the target disease. Use only candidates in the requested ontology category. The relationship\nmust point from the candidate toward the disease; do not select consequences of the disease,\nsymptoms, tests, treatments, or incidental associations. Apply the category semantics in the\nsystem prompt. Copy selected node names exactly into `node_list`; do not add or rename nodes.\n\nREFERENCE DOCUMENTS\n<!-- DOCUMENT doc-5dcd227277b1092e791dbada START -->\nSource: S\nTitle: T\nURL: http://u\n\nDoc text.\n<!-- DOCUMENT doc-5dcd227277b1092e791dbada END -->\n\nCANDIDATE RISK FACTORS (habit)\n- Cough\n- Heartburn",
+  "schema": {
+   "properties": {
+    "summary": {
+     "description": "Concise summary of why the selected nodes are supported.",
+     "title": "Summary",
+     "type": "string"
+    },
+    "node_list": {
+     "description": "Exact subset of candidate names supported by the documents.",
+     "items": {
+      "type": "string"
+     },
+     "title": "Node List",
+     "type": "array"
+    }
+   },
+   "required": [
+    "summary"
+   ],
+   "title": "OutputFormat",
+   "type": "object"
+  }
+ },
+ "probability": {
+  "prior": {
+   "system": "You are a medical epidemiology expert estimating population-level disease prevalence.\n\nProvide your best-calibrated estimate using general medical and epidemiological knowledge.\n\nReturn the estimated number of current cases per 1,000,000 adults as an integer from 0 to 1,000,000. This representation is used to preserve precision for rare diseases. Do not round the estimate to a percentage or automatically return zero merely because the disease is rare.",
+   "user": "Estimate the point prevalence of gerd in the general adult population.\n\nInterpret point prevalence as the number of randomly selected adults per 1,000,000 who currently have the disease.",
+   "schema": {
+    "properties": {
+     "score": {
+      "description": "Estimated number of current cases per 1,000,000 adults",
+      "maximum": 1000000,
+      "minimum": 0,
+      "title": "Score",
+      "type": "integer"
+     }
+    },
+    "required": [
+     "score"
+    ],
+    "title": "PriorOutputFormat",
+    "type": "object"
+   }
+  },
+  "symptom": {
+   "system": "You are a medical expert estimating conditional symptom frequencies for a coarse-grained clinical ontology.\n\nEstimate P(symptom | disease): the probability that a typical adult with the disease has the symptom during the active disease episode and would acknowledge it if specifically asked during an initial clinical evaluation.\n\nInterpretation rules:\n- Estimate symptom presence, not the probability that it is mentioned spontaneously.\n- Consider the general adult patient population across typical clinical settings.\n- If the disease label is broad, consider its standard clinical scope and average across its common subtypes and presentations according to their approximate frequency. Do not restrict it to a single subtype.\n- If the symptom label is broad, include clinically equivalent ways in which that symptom may be experienced or described, but do not include unrelated manifestations.\n- Estimate the probability attributable to the current disease episode, not the patient's lifetime probability of experiencing the symptom.\n- Return a best-calibrated central estimate as an integer from 0 to 100.\n- Use 0 or 100 only when the symptom is essentially never or almost always present, respectively.\n- Perform the clinical reasoning internally and do not explain it.\n",
+   "user": "Estimate P(symptom | disease) for the following pair.\n\nDisease: gerd\nSymptom: Heartburn\n\nWhat percentage of typical adult patients with this disease have this symptom during the active disease episode and would acknowledge it if specifically asked?",
+   "schema": {
+    "properties": {
+     "score": {
+      "description": "Estimated percentage probability",
+      "maximum": 100,
+      "minimum": 0,
+      "title": "Score",
+      "type": "integer"
+     }
+    },
+    "required": [
+     "score"
+    ],
+    "title": "PercentageOutputFormat",
+    "type": "object"
+   }
+  },
+  "risk_factor": {
+   "system": "You are a medical epidemiology expert estimating conditional disease frequencies for a coarse-grained clinical ontology.\n\nEstimate P(disease | risk factor): the probability that a randomly selected adult with the specified risk factor currently has the disease.\n\nInterpretation rules:\n- Estimate current disease status, not lifetime risk or the probability of developing the disease eventually.\n- Treat the risk factor as present according to its standard clinical meaning.\n- For time-dependent risk factors such as recent surgery, trauma, travel, exposure, or immobility, use the clinically relevant risk window for the disease.\n- Average over the remaining characteristics of adults with the risk factor, including typical age, sex, comorbidities, and co-occurring risk factors.\n- Do not interpret an association as certainty or assume that the risk factor is the sole cause of the disease.\n- If the disease label is broad, average across its common subtypes according to their approximate frequency.\n- If the risk-factor label is broad, use its usual population-level clinical interpretation rather than selecting an unusually severe form.\n- Return the estimated number of current disease cases per 1,000,000 adults with the risk factor.\n- Return a best-calibrated integer from 0 to 1,000,000.\n- Do not automatically return zero merely because the disease is rare.\n- Perform the medical reasoning internally and do not explain it.",
+   "user": "Estimate P(disease | risk factor) for the following pair.\n\nRisk factor: Smoking\nDisease: gerd\n\nAmong 1,000,000 typical adults with this risk factor, approximately how many currently have this disease?",
+   "schema": {
+    "properties": {
+     "score": {
+      "description": "Estimated number of current cases per 1,000,000 adults with the risk factor",
+      "maximum": 1000000,
+      "minimum": 0,
+      "title": "Score",
+      "type": "integer"
+     }
+    },
+    "required": [
+     "score"
+    ],
+    "title": "RiskFactorOutputFormat",
+    "type": "object"
+   }
+  }
+ }
+}

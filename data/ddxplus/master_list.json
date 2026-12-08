@@ -1,0 +1,4414 @@
+[
+  {
+    "name": "pain related to consultation",
+    "type": "symptom"
+  },
+  {
+    "name": "pain worsened by breathing",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - a knife stroke",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - heartbreaking",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - violent",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - breast(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - breast(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - side of the chest(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - lower chest",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - side of the chest(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - upper chest",
+    "type": "symptom"
+  },
+  {
+    "name": "shortness of breath",
+    "type": "symptom"
+  },
+  {
+    "name": "chest pain at rest",
+    "type": "symptom"
+  },
+  {
+    "name": "symptoms worsened by exertion",
+    "type": "symptom"
+  },
+  {
+    "name": "swelling presence",
+    "type": "symptom"
+  },
+  {
+    "name": "pain related to consultation",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - forehead",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - eye(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - eye(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - cheek(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - cheek(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - temple(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - temple(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - haunting",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - tugging",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - sharp",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - violent",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - a knife stroke",
+    "type": "symptom"
+  },
+  {
+    "name": "excessive tearing",
+    "type": "symptom"
+  },
+  {
+    "name": "nasal congestion clear",
+    "type": "symptom"
+  },
+  {
+    "name": "limb paralysis history",
+    "type": "symptom"
+  },
+  {
+    "name": "pain related to consultation",
+    "type": "symptom"
+  },
+  {
+    "name": "violent vomiting",
+    "type": "symptom"
+  },
+  {
+    "name": "nausea",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - epigastric",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - lower chest",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - upper chest",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - belly",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - flank(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - flank(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - hypochondrium(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - hypochondrium(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - sickening",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - haunting",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - a knife stroke",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - heartbreaking",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - violent",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - thoracic spine",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - scapula(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - scapula(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "hematemesis",
+    "type": "symptom"
+  },
+  {
+    "name": "shortness of breath",
+    "type": "symptom"
+  },
+  {
+    "name": "pain related to consultation",
+    "type": "symptom"
+  },
+  {
+    "name": "pain worsened by movement",
+    "type": "symptom"
+  },
+  {
+    "name": "pain worsened by breathing",
+    "type": "symptom"
+  },
+  {
+    "name": "severe cough",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - a knife stroke",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - heartbreaking",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - violent",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - haunting",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - sharp",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - posterior chest wall(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - posterior chest wall(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - breast(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - side of the chest(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - side of the chest(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - breast(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - lower chest",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - upper chest",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - posterior chest wall(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - posterior chest wall(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "cough",
+    "type": "symptom"
+  },
+  {
+    "name": "shortness of breath",
+    "type": "symptom"
+  },
+  {
+    "name": "swelling presence",
+    "type": "symptom"
+  },
+  {
+    "name": "pain related to consultation",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - epigastric",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - hypochondrium(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - lower chest",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - belly",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - hypochondrium(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - upper chest",
+    "type": "symptom"
+  },
+  {
+    "name": "heartburn",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - burning",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - sensitive",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - sickening",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - tugging",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - a knife stroke",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - haunting",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - scary",
+    "type": "symptom"
+  },
+  {
+    "name": "symptoms worsened after eating",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - upper chest",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - lower chest",
+    "type": "symptom"
+  },
+  {
+    "name": "cough",
+    "type": "symptom"
+  },
+  {
+    "name": "symptoms worsened lying down",
+    "type": "symptom"
+  },
+  {
+    "name": "hematemesis",
+    "type": "symptom"
+  },
+  {
+    "name": "melena",
+    "type": "symptom"
+  },
+  {
+    "name": "skin lesion presence",
+    "type": "symptom"
+  },
+  {
+    "name": "pain related to consultation",
+    "type": "symptom"
+  },
+  {
+    "name": "fever",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - labia majora(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - upper gum",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - labia majora(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - lower gum",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - internal cheek(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - internal cheek(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - bottom lip(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - upper lip(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - palace",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - penis",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - labia minora(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - labia minora(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - scrotum",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - under the tongue",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - above the tongue",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - testicle(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - testicle(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "swollen lymph nodes",
+    "type": "symptom"
+  },
+  {
+    "name": "weight loss involuntary",
+    "type": "symptom"
+  },
+  {
+    "name": "nausea",
+    "type": "symptom"
+  },
+  {
+    "name": "severe fatigue",
+    "type": "symptom"
+  },
+  {
+    "name": "diffuse muscle pain",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - exhausting",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - tedious",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - sensitive",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - a pulse",
+    "type": "symptom"
+  },
+  {
+    "name": "excessive sweating",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - top of the head",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - temple(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - forehead",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - back of head",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - temple(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - back of the neck",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - cervical spine",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - occiput",
+    "type": "symptom"
+  },
+  {
+    "name": "diarrhea",
+    "type": "symptom"
+  },
+  {
+    "name": "sore throat",
+    "type": "symptom"
+  },
+  {
+    "name": "pain related to consultation",
+    "type": "symptom"
+  },
+  {
+    "name": "lightheadedness",
+    "type": "symptom"
+  },
+  {
+    "name": "severe fatigue",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - exhausting",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - a cramp",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - tugging",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - sensitive",
+    "type": "symptom"
+  },
+  {
+    "name": "shortness of breath",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - temple(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - back of head",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - forehead",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - temple(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - top of the head",
+    "type": "symptom"
+  },
+  {
+    "name": "dizziness",
+    "type": "symptom"
+  },
+  {
+    "name": "skin pallor",
+    "type": "symptom"
+  },
+  {
+    "name": "fatigue",
+    "type": "symptom"
+  },
+  {
+    "name": "hematochezia",
+    "type": "symptom"
+  },
+  {
+    "name": "melena",
+    "type": "symptom"
+  },
+  {
+    "name": "menorrhagia",
+    "type": "symptom"
+  },
+  {
+    "name": "pain related to consultation",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - burning",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - sensitive",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - tonsil(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - tonsil(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - pharynx",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - thyroid cartilage",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - palace",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - under the jaw",
+    "type": "symptom"
+  },
+  {
+    "name": "nasal congestion clear",
+    "type": "symptom"
+  },
+  {
+    "name": "cough",
+    "type": "symptom"
+  },
+  {
+    "name": "hemoptysis",
+    "type": "symptom"
+  },
+  {
+    "name": "fever",
+    "type": "symptom"
+  },
+  {
+    "name": "pain related to consultation",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - heavy",
+    "type": "symptom"
+  },
+  {
+    "name": "skin lesion presence",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - iliac fossa(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - iliac fossa(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - iliac fossa(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - hip(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - hip(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - iliac fossa(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - testicle(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - testicle(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "severe cough",
+    "type": "symptom"
+  },
+  {
+    "name": "abdominal bloating",
+    "type": "symptom"
+  },
+  {
+    "name": "symptoms worsened by valsalva",
+    "type": "symptom"
+  },
+  {
+    "name": "inability to pass stool gas",
+    "type": "symptom"
+  },
+  {
+    "name": "shortness of breath",
+    "type": "symptom"
+  },
+  {
+    "name": "difficulty swallowing",
+    "type": "symptom"
+  },
+  {
+    "name": "double vision",
+    "type": "symptom"
+  },
+  {
+    "name": "dysarthria",
+    "type": "symptom"
+  },
+  {
+    "name": "eyelid droop",
+    "type": "symptom"
+  },
+  {
+    "name": "jaw pain or weakness",
+    "type": "symptom"
+  },
+  {
+    "name": "limb weakness bilateral",
+    "type": "symptom"
+  },
+  {
+    "name": "limb paralysis history",
+    "type": "symptom"
+  },
+  {
+    "name": "muscle weakness fatigability",
+    "type": "symptom"
+  },
+  {
+    "name": "post tussive vomiting",
+    "type": "symptom"
+  },
+  {
+    "name": "severe cough",
+    "type": "symptom"
+  },
+  {
+    "name": "inspiratory wheeze",
+    "type": "symptom"
+  },
+  {
+    "name": "skin lesion presence",
+    "type": "symptom"
+  },
+  {
+    "name": "pain related to consultation",
+    "type": "symptom"
+  },
+  {
+    "name": "swelling presence",
+    "type": "symptom"
+  },
+  {
+    "name": "allergen exposure",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - back of the neck",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - mouth",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - biceps(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - thyroid cartilage",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - biceps(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - ankle(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - ankle(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - cervical spine",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - thoracic spine",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - lumbar spine",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - thigh(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - thigh(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - shoulder(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - shoulder(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - epigastric",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - forearm(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - forearm(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "swelling location - forehead",
+    "type": "symptom"
+  },
+  {
+    "name": "swelling location - nose",
+    "type": "symptom"
+  },
+  {
+    "name": "swelling location - cheek(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "swelling location - cheek(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - a knife stroke",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - a cramp",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - sharp",
+    "type": "symptom"
+  },
+  {
+    "name": "lightheadedness",
+    "type": "symptom"
+  },
+  {
+    "name": "diarrhea",
+    "type": "symptom"
+  },
+  {
+    "name": "shortness of breath",
+    "type": "symptom"
+  },
+  {
+    "name": "loss of consciousness",
+    "type": "symptom"
+  },
+  {
+    "name": "stridor",
+    "type": "symptom"
+  },
+  {
+    "name": "expiratory wheeze",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - flank(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - iliac fossa(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - flank(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - iliac fossa(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - epigastric",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - hypochondrium(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - hypochondrium(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - belly",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - pubis",
+    "type": "symptom"
+  },
+  {
+    "name": "nausea",
+    "type": "symptom"
+  },
+  {
+    "name": "pain related to consultation",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - a knife stroke",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - sharp",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - tonsil(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - tonsil(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - palace",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - pharynx",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - back of the neck",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - side of the neck(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - side of the neck(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - under the jaw",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - trachea",
+    "type": "symptom"
+  },
+  {
+    "name": "stridor",
+    "type": "symptom"
+  },
+  {
+    "name": "voice change",
+    "type": "symptom"
+  },
+  {
+    "name": "excessive salivation",
+    "type": "symptom"
+  },
+  {
+    "name": "difficulty swallowing",
+    "type": "symptom"
+  },
+  {
+    "name": "fever",
+    "type": "symptom"
+  },
+  {
+    "name": "shortness of breath",
+    "type": "symptom"
+  },
+  {
+    "name": "pain improved leaning forward",
+    "type": "symptom"
+  },
+  {
+    "name": "limb weakness bilateral",
+    "type": "symptom"
+  },
+  {
+    "name": "paresthesia bilateral",
+    "type": "symptom"
+  },
+  {
+    "name": "facial weakness",
+    "type": "symptom"
+  },
+  {
+    "name": "shortness of breath",
+    "type": "symptom"
+  },
+  {
+    "name": "foot numbness",
+    "type": "symptom"
+  },
+  {
+    "name": "limb paralysis history",
+    "type": "symptom"
+  },
+  {
+    "name": "generalized paresthesia",
+    "type": "symptom"
+  },
+  {
+    "name": "facial paralysis",
+    "type": "symptom"
+  },
+  {
+    "name": "pain related to consultation",
+    "type": "symptom"
+  },
+  {
+    "name": "voice change",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - burning",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - sensitive",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - under the jaw",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - tonsil(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - tonsil(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - palace",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - pharynx",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - thyroid cartilage",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - trachea",
+    "type": "symptom"
+  },
+  {
+    "name": "cough",
+    "type": "symptom"
+  },
+  {
+    "name": "fever",
+    "type": "symptom"
+  },
+  {
+    "name": "whooping cough",
+    "type": "symptom"
+  },
+  {
+    "name": "stridor",
+    "type": "symptom"
+  },
+  {
+    "name": "shortness of breath",
+    "type": "symptom"
+  },
+  {
+    "name": "nasal congestion clear",
+    "type": "symptom"
+  },
+  {
+    "name": "symptoms worsened at night",
+    "type": "symptom"
+  },
+  {
+    "name": "fever",
+    "type": "symptom"
+  },
+  {
+    "name": "excessive salivation",
+    "type": "symptom"
+  },
+  {
+    "name": "palpitations",
+    "type": "symptom"
+  },
+  {
+    "name": "dizziness",
+    "type": "symptom"
+  },
+  {
+    "name": "lightheadedness",
+    "type": "symptom"
+  },
+  {
+    "name": "pain related to consultation",
+    "type": "symptom"
+  },
+  {
+    "name": "shortness of breath",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - burning",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - heavy",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - haunting",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - tugging",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - a knife stroke",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - a cramp",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - a pulse",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - tedious",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - sharp",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - top of the head",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - temple(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - forehead",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - temple(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - back of head",
+    "type": "symptom"
+  },
+  {
+    "name": "irregular heartbeat",
+    "type": "symptom"
+  },
+  {
+    "name": "palpitations",
+    "type": "symptom"
+  },
+  {
+    "name": "shortness of breath",
+    "type": "symptom"
+  },
+  {
+    "name": "dizziness",
+    "type": "symptom"
+  },
+  {
+    "name": "symptoms worsened by exertion",
+    "type": "symptom"
+  },
+  {
+    "name": "productive cough",
+    "type": "symptom"
+  },
+  {
+    "name": "shortness of breath",
+    "type": "symptom"
+  },
+  {
+    "name": "cough",
+    "type": "symptom"
+  },
+  {
+    "name": "hemoptysis",
+    "type": "symptom"
+  },
+  {
+    "name": "nasal congestion clear",
+    "type": "symptom"
+  },
+  {
+    "name": "nasal throat itch",
+    "type": "symptom"
+  },
+  {
+    "name": "eye itching",
+    "type": "symptom"
+  },
+  {
+    "name": "cough",
+    "type": "symptom"
+  },
+  {
+    "name": "pain related to consultation",
+    "type": "symptom"
+  },
+  {
+    "name": "general malaise",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - exhausting",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - a pulse",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - tedious",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - sensitive",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - a cramp",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - tugging",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - sharp",
+    "type": "symptom"
+  },
+  {
+    "name": "fever",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - back of the neck",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - back of head",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - top of the head",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - forehead",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - cervical spine",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - occiput",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - temple(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - temple(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - epigastric",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - flank(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - flank(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - iliac fossa(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - iliac fossa(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - hypochondrium(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - hypochondrium(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - belly",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - pubis",
+    "type": "symptom"
+  },
+  {
+    "name": "diarrhea",
+    "type": "symptom"
+  },
+  {
+    "name": "shortness of breath",
+    "type": "symptom"
+  },
+  {
+    "name": "nausea",
+    "type": "symptom"
+  },
+  {
+    "name": "anorexia symptoms",
+    "type": "symptom"
+  },
+  {
+    "name": "swollen lymph nodes",
+    "type": "symptom"
+  },
+  {
+    "name": "skin lesion presence",
+    "type": "symptom"
+  },
+  {
+    "name": "facial flushing",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - mouth",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - thyroid cartilage",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - biceps(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - back of the neck",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - biceps(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - ankle(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - ankle(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - cervical spine",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - thoracic spine",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - lumbar spine",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - thigh(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - thigh(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - shoulder(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - shoulder(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - epigastric",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - forearm(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - forearm(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - dorsal aspect of the hand(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - dorsal aspect of the hand(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "shortness of breath",
+    "type": "symptom"
+  },
+  {
+    "name": "nausea",
+    "type": "symptom"
+  },
+  {
+    "name": "palpitations",
+    "type": "symptom"
+  },
+  {
+    "name": "expiratory wheeze",
+    "type": "symptom"
+  },
+  {
+    "name": "diarrhea",
+    "type": "symptom"
+  },
+  {
+    "name": "lightheadedness",
+    "type": "symptom"
+  },
+  {
+    "name": "pain related to consultation",
+    "type": "symptom"
+  },
+  {
+    "name": "shortness of breath",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - a knife stroke",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - sensitive",
+    "type": "symptom"
+  },
+  {
+    "name": "symptoms worsened by exertion",
+    "type": "symptom"
+  },
+  {
+    "name": "symptoms worsened lying down",
+    "type": "symptom"
+  },
+  {
+    "name": "dyspnea on exertion",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - breast(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - breast(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - side of the chest(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - lower chest",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - side of the chest(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - upper chest",
+    "type": "symptom"
+  },
+  {
+    "name": "general malaise",
+    "type": "symptom"
+  },
+  {
+    "name": "palpitations",
+    "type": "symptom"
+  },
+  {
+    "name": "stridor",
+    "type": "symptom"
+  },
+  {
+    "name": "muscle spasms",
+    "type": "symptom"
+  },
+  {
+    "name": "tongue protrusion difficulty",
+    "type": "symptom"
+  },
+  {
+    "name": "neck muscle spasms",
+    "type": "symptom"
+  },
+  {
+    "name": "lockjaw",
+    "type": "symptom"
+  },
+  {
+    "name": "laryngospasm",
+    "type": "symptom"
+  },
+  {
+    "name": "shortness of breath",
+    "type": "symptom"
+  },
+  {
+    "name": "uncontrolled eye movement",
+    "type": "symptom"
+  },
+  {
+    "name": "eyelid droop",
+    "type": "symptom"
+  },
+  {
+    "name": "pain related to consultation",
+    "type": "symptom"
+  },
+  {
+    "name": "swelling presence",
+    "type": "symptom"
+  },
+  {
+    "name": "swelling location - ankle(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "swelling location - thigh(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "swelling location - dorsal aspect of the foot(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "swelling location - thigh(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "swelling location - ankle(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "swelling location - dorsal aspect of the foot(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "swelling location - sole(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "swelling location - sole(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "swelling location - lateral side of the foot(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "swelling location - lateral side of the foot(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "swelling location - calf(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "swelling location - calf(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "swelling location - toe (1)(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "swelling location - toe (1)(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "swelling location - toe (2)(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - tedious",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - tugging",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - heavy",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - sensitive",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - sharp",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - dorsal aspect of the foot(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - thigh(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - thigh(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - ankle(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - ankle(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - dorsal aspect of the foot(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - sole(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - sole(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - lateral side of the foot(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - lateral side of the foot(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - calf(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - calf(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - toe (1)(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - toe (1)(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - toe (2)(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - toe (2)(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - toe (3)(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - toe (3)(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - little toe (4)(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - little toe (4)(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - posterior aspect of the ankle(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - posterior aspect of the ankle(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - tibia(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - heel(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - tibia(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "weight gain",
+    "type": "symptom"
+  },
+  {
+    "name": "pain related to consultation",
+    "type": "symptom"
+  },
+  {
+    "name": "skin lesion presence",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - sharp",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - sensitive",
+    "type": "symptom"
+  },
+  {
+    "name": "shortness of breath",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - cheek(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - nose",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - cheek(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "mouth ulcers",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - back of the neck",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - ankle(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - shoulder(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - shoulder(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - ankle(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - dorsal aspect of the wrist(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - dorsal aspect of the wrist(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - palmar face of the wrist(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - palmar face of the wrist(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - knee(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - knee(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - popliteal fossa(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - popliteal fossa(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - hip(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - hip(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - side of the neck(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - side of the neck(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - elbow(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - axilla(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - elbow(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "fatigue",
+    "type": "symptom"
+  },
+  {
+    "name": "swelling presence",
+    "type": "symptom"
+  },
+  {
+    "name": "cough",
+    "type": "symptom"
+  },
+  {
+    "name": "hemoptysis",
+    "type": "symptom"
+  },
+  {
+    "name": "fever",
+    "type": "symptom"
+  },
+  {
+    "name": "shortness of breath",
+    "type": "symptom"
+  },
+  {
+    "name": "weight loss involuntary",
+    "type": "symptom"
+  },
+  {
+    "name": "pain related to consultation",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - exhausting",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - tedious",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - heavy",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - thyroid cartilage",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - biceps(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - biceps(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - thoracic spine",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - shoulder(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - shoulder(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - under the jaw",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - trachea",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - triceps(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - triceps(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - lower chest",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - breast(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - breast(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - upper chest",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - epigastric",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - side of the chest(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - side of the chest(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - biceps(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - biceps(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - thyroid cartilage",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - thoracic spine",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - shoulder(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - shoulder(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - scapula(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - scapula(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - posterior chest wall(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - posterior chest wall(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - under the jaw",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - trachea",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - triceps(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - triceps(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "symptoms worsened by exertion",
+    "type": "symptom"
+  },
+  {
+    "name": "worsening angina",
+    "type": "symptom"
+  },
+  {
+    "name": "chest pain at rest",
+    "type": "symptom"
+  },
+  {
+    "name": "shortness of breath",
+    "type": "symptom"
+  },
+  {
+    "name": "nausea",
+    "type": "symptom"
+  },
+  {
+    "name": "fatigue",
+    "type": "symptom"
+  },
+  {
+    "name": "excessive sweating",
+    "type": "symptom"
+  },
+  {
+    "name": "pain related to consultation",
+    "type": "symptom"
+  },
+  {
+    "name": "symptoms worsened by exertion",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - exhausting",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - tedious",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - heavy",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - shoulder(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - thyroid cartilage",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - thoracic spine",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - biceps(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - biceps(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - shoulder(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - under the jaw",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - trachea",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - triceps(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - triceps(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - lower chest",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - breast(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - epigastric",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - breast(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - upper chest",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - side of the chest(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - side of the chest(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - biceps(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - biceps(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - thyroid cartilage",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - thoracic spine",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - shoulder(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - shoulder(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - scapula(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - scapula(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - posterior chest wall(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - posterior chest wall(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - under the jaw",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - trachea",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - triceps(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - triceps(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "shortness of breath",
+    "type": "symptom"
+  },
+  {
+    "name": "fatigue",
+    "type": "symptom"
+  },
+  {
+    "name": "unusual bleeding bruising",
+    "type": "symptom"
+  },
+  {
+    "name": "confusion",
+    "type": "symptom"
+  },
+  {
+    "name": "cough",
+    "type": "symptom"
+  },
+  {
+    "name": "shortness of breath",
+    "type": "symptom"
+  },
+  {
+    "name": "sore throat",
+    "type": "symptom"
+  },
+  {
+    "name": "diarrhea",
+    "type": "symptom"
+  },
+  {
+    "name": "nausea",
+    "type": "symptom"
+  },
+  {
+    "name": "diffuse muscle pain",
+    "type": "symptom"
+  },
+  {
+    "name": "fatigue",
+    "type": "symptom"
+  },
+  {
+    "name": "fever",
+    "type": "symptom"
+  },
+  {
+    "name": "pain related to consultation",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - sensitive",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - sharp",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - ear(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - ear(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "nasal congestion clear",
+    "type": "symptom"
+  },
+  {
+    "name": "fever",
+    "type": "symptom"
+  },
+  {
+    "name": "irritability",
+    "type": "symptom"
+  },
+  {
+    "name": "cough",
+    "type": "symptom"
+  },
+  {
+    "name": "pain related to consultation",
+    "type": "symptom"
+  },
+  {
+    "name": "paresthesia bilateral",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - a cramp",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - sharp",
+    "type": "symptom"
+  },
+  {
+    "name": "fear of death",
+    "type": "symptom"
+  },
+  {
+    "name": "palpitations",
+    "type": "symptom"
+  },
+  {
+    "name": "depersonalization",
+    "type": "symptom"
+  },
+  {
+    "name": "shortness of breath",
+    "type": "symptom"
+  },
+  {
+    "name": "lightheadedness",
+    "type": "symptom"
+  },
+  {
+    "name": "excessive sweating",
+    "type": "symptom"
+  },
+  {
+    "name": "choking sensation",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - side of the chest(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - side of the chest(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - hypochondrium(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - hypochondrium(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - iliac fossa(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - flank(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - flank(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - iliac fossa(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - belly",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - pubis",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - lower chest",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - breast(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - breast(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - upper chest",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - epigastric",
+    "type": "symptom"
+  },
+  {
+    "name": "generalized paresthesia",
+    "type": "symptom"
+  },
+  {
+    "name": "nausea",
+    "type": "symptom"
+  },
+  {
+    "name": "expiratory wheeze",
+    "type": "symptom"
+  },
+  {
+    "name": "shortness of breath",
+    "type": "symptom"
+  },
+  {
+    "name": "cough",
+    "type": "symptom"
+  },
+  {
+    "name": "pain related to consultation",
+    "type": "symptom"
+  },
+  {
+    "name": "cough",
+    "type": "symptom"
+  },
+  {
+    "name": "productive cough",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - burning",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - sensitive",
+    "type": "symptom"
+  },
+  {
+    "name": "symptoms worsened at night",
+    "type": "symptom"
+  },
+  {
+    "name": "shortness of breath",
+    "type": "symptom"
+  },
+  {
+    "name": "expiratory wheeze",
+    "type": "symptom"
+  },
+  {
+    "name": "fever",
+    "type": "symptom"
+  },
+  {
+    "name": "sore throat",
+    "type": "symptom"
+  },
+  {
+    "name": "nasal congestion clear",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - side of the chest(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - lower chest",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - side of the chest(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - posterior chest wall(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - pharynx",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - posterior chest wall(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - breast(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - breast(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - upper chest",
+    "type": "symptom"
+  },
+  {
+    "name": "expiratory wheeze",
+    "type": "symptom"
+  },
+  {
+    "name": "cough",
+    "type": "symptom"
+  },
+  {
+    "name": "shortness of breath",
+    "type": "symptom"
+  },
+  {
+    "name": "productive cough",
+    "type": "symptom"
+  },
+  {
+    "name": "pain related to consultation",
+    "type": "symptom"
+  },
+  {
+    "name": "swelling presence",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - a knife stroke",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - sharp",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - sensitive",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - side of the chest(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - scapula(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - posterior chest wall(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - side of the chest(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - scapula(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - posterior chest wall(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - breast(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - breast(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - upper chest",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - epigastric",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - lower chest",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - calf(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - calf(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - thigh(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - thigh(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - popliteal fossa(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - popliteal fossa(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - ischio jambier(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - ischio jambier(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - posterior aspect of the ankle(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - posterior aspect of the ankle(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - posterior chest wall(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - side of the chest(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - scapula(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - side of the chest(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - scapula(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - posterior chest wall(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - breast(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - breast(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - upper chest",
+    "type": "symptom"
+  },
+  {
+    "name": "shortness of breath",
+    "type": "symptom"
+  },
+  {
+    "name": "pain worsened by breathing",
+    "type": "symptom"
+  },
+  {
+    "name": "loss of consciousness",
+    "type": "symptom"
+  },
+  {
+    "name": "hemoptysis",
+    "type": "symptom"
+  },
+  {
+    "name": "swelling location - calf(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "swelling location - calf(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "swelling location - posterior aspect of the ankle(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "swelling location - posterior aspect of the ankle(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain related to consultation",
+    "type": "symptom"
+  },
+  {
+    "name": "nasal congestion clear",
+    "type": "symptom"
+  },
+  {
+    "name": "sore throat",
+    "type": "symptom"
+  },
+  {
+    "name": "fever",
+    "type": "symptom"
+  },
+  {
+    "name": "cough",
+    "type": "symptom"
+  },
+  {
+    "name": "excessive sweating",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - tedious",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - heavy",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - sensitive",
+    "type": "symptom"
+  },
+  {
+    "name": "diffuse muscle pain",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - cheek(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - occiput",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - cheek(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - top of the head",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - forehead",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - temple(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - temple(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "productive cough",
+    "type": "symptom"
+  },
+  {
+    "name": "pain related to consultation",
+    "type": "symptom"
+  },
+  {
+    "name": "skin lesion presence",
+    "type": "symptom"
+  },
+  {
+    "name": "cough",
+    "type": "symptom"
+  },
+  {
+    "name": "fever",
+    "type": "symptom"
+  },
+  {
+    "name": "severe fatigue",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - exhausting",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - sensitive",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - heavy",
+    "type": "symptom"
+  },
+  {
+    "name": "diffuse muscle pain",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - back of the neck",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - top of the head",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - back of head",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - forehead",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - side of the neck(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - side of the neck(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - occiput",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - pharynx",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - temple(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - temple(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "excessive sweating",
+    "type": "symptom"
+  },
+  {
+    "name": "chills",
+    "type": "symptom"
+  },
+  {
+    "name": "nasal congestion clear",
+    "type": "symptom"
+  },
+  {
+    "name": "loss of appetite",
+    "type": "symptom"
+  },
+  {
+    "name": "sore throat",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - side of the neck(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - back of the neck",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - side of the neck(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - forehead",
+    "type": "symptom"
+  },
+  {
+    "name": "skin lesion presence",
+    "type": "symptom"
+  },
+  {
+    "name": "pain related to consultation",
+    "type": "symptom"
+  },
+  {
+    "name": "productive cough",
+    "type": "symptom"
+  },
+  {
+    "name": "cough",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - a knife stroke",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - sharp",
+    "type": "symptom"
+  },
+  {
+    "name": "fever",
+    "type": "symptom"
+  },
+  {
+    "name": "diffuse muscle pain",
+    "type": "symptom"
+  },
+  {
+    "name": "chills",
+    "type": "symptom"
+  },
+  {
+    "name": "shortness of breath",
+    "type": "symptom"
+  },
+  {
+    "name": "loss of appetite",
+    "type": "symptom"
+  },
+  {
+    "name": "general malaise",
+    "type": "symptom"
+  },
+  {
+    "name": "symptoms worsened at night",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - side of the chest(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - side of the chest(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - posterior chest wall(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - posterior chest wall(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - lower chest",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - breast(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - breast(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - upper chest",
+    "type": "symptom"
+  },
+  {
+    "name": "pain worsened by breathing",
+    "type": "symptom"
+  },
+  {
+    "name": "hemoptysis",
+    "type": "symptom"
+  },
+  {
+    "name": "nasal congestion clear",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - commissure(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - back of the neck",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - commissure(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - cervical spine",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - thoracic spine",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - shoulder(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - lumbar spine",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - shoulder(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - buttock(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - buttock(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - flank(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - flank(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - side of the neck(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - side of the neck(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - posterior chest wall(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - posterior chest wall(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - belly",
+    "type": "symptom"
+  },
+  {
+    "name": "pain related to consultation",
+    "type": "symptom"
+  },
+  {
+    "name": "purulent nasal discharge",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - burning",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - sharp",
+    "type": "symptom"
+  },
+  {
+    "name": "cough",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - forehead",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - cheek(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - cheek(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - nose",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - mouth",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - eye(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - eye(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - forehead",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - temple(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - temple(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - back of head",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - nose",
+    "type": "symptom"
+  },
+  {
+    "name": "loss of smell",
+    "type": "symptom"
+  },
+  {
+    "name": "fever",
+    "type": "symptom"
+  },
+  {
+    "name": "nasal congestion clear",
+    "type": "symptom"
+  },
+  {
+    "name": "pain related to consultation",
+    "type": "symptom"
+  },
+  {
+    "name": "loss of smell",
+    "type": "symptom"
+  },
+  {
+    "name": "cough",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - burning",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - sharp",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - cheek(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - forehead",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - nose",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - cheek(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - mouth",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - eye(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - eye(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - temple(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - temple(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "purulent nasal discharge",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - nose",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - back of head",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - temple(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - temple(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - forehead",
+    "type": "symptom"
+  },
+  {
+    "name": "nasal congestion clear",
+    "type": "symptom"
+  },
+  {
+    "name": "shortness of breath",
+    "type": "symptom"
+  },
+  {
+    "name": "nasal congestion clear",
+    "type": "symptom"
+  },
+  {
+    "name": "fever",
+    "type": "symptom"
+  },
+  {
+    "name": "expiratory wheeze",
+    "type": "symptom"
+  },
+  {
+    "name": "decreased appetite",
+    "type": "symptom"
+  },
+  {
+    "name": "cough",
+    "type": "symptom"
+  },
+  {
+    "name": "sleep apnea",
+    "type": "symptom"
+  },
+  {
+    "name": "hemoptysis",
+    "type": "symptom"
+  },
+  {
+    "name": "pain related to consultation",
+    "type": "symptom"
+  },
+  {
+    "name": "shortness of breath",
+    "type": "symptom"
+  },
+  {
+    "name": "weight loss involuntary",
+    "type": "symptom"
+  },
+  {
+    "name": "cough",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - posterior chest wall(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - posterior chest wall(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "loss of appetite",
+    "type": "symptom"
+  },
+  {
+    "name": "fatigue",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - a knife stroke",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - exhausting",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - sensitive",
+    "type": "symptom"
+  },
+  {
+    "name": "pain related to consultation",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - heavy",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - sickening",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - sharp",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - scary",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - tedious",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - biceps(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - biceps(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - thoracic spine",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - thyroid cartilage",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - shoulder(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - shoulder(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - under the jaw",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - trachea",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - triceps(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - triceps(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - lower chest",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - upper chest",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - epigastric",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - breast(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - breast(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - side of the chest(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - side of the chest(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - biceps(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - biceps(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - thyroid cartilage",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - thoracic spine",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - shoulder(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - shoulder(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - scapula(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - scapula(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - posterior chest wall(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - posterior chest wall(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - under the jaw",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - trachea",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - triceps(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - triceps(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "shortness of breath",
+    "type": "symptom"
+  },
+  {
+    "name": "loss of appetite",
+    "type": "symptom"
+  },
+  {
+    "name": "excessive sweating",
+    "type": "symptom"
+  },
+  {
+    "name": "nausea",
+    "type": "symptom"
+  },
+  {
+    "name": "fatigue",
+    "type": "symptom"
+  },
+  {
+    "name": "pain related to consultation",
+    "type": "symptom"
+  },
+  {
+    "name": "swollen lymph nodes",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - burning",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - sensitive",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - sharp",
+    "type": "symptom"
+  },
+  {
+    "name": "shortness of breath",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - finger (ring finger)(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - finger (index)(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - finger (middle)(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - finger (middle)(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - finger (index)(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - finger (ring finger)(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - finger (little finger)(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - finger (little finger)(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - shoulder(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - shoulder(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - dorsal aspect of the wrist(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - dorsal aspect of the wrist(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - palmar face of the wrist(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - palmar face of the wrist(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - knee(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - knee(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - popliteal fossa(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - popliteal fossa(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - hip(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - hip(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - thumb(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - side of the chest(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - thumb(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - side of the chest(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - breast(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - breast(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "seizure",
+    "type": "symptom"
+  },
+  {
+    "name": "eye redness",
+    "type": "symptom"
+  },
+  {
+    "name": "vaginal discharge",
+    "type": "symptom"
+  },
+  {
+    "name": "pain related to consultation",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - a cramp",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - sensitive",
+    "type": "symptom"
+  },
+  {
+    "name": "pale stools dark urine",
+    "type": "symptom"
+  },
+  {
+    "name": "skin lesion presence",
+    "type": "symptom"
+  },
+  {
+    "name": "lesion location - epigastric",
+    "type": "symptom"
+  },
+  {
+    "name": "weight loss involuntary",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - epigastric",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - hypochondrium(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - belly",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - flank(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "fatigue",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - thoracic spine",
+    "type": "symptom"
+  },
+  {
+    "name": "diarrhea",
+    "type": "symptom"
+  },
+  {
+    "name": "cough",
+    "type": "symptom"
+  },
+  {
+    "name": "nausea",
+    "type": "symptom"
+  },
+  {
+    "name": "pain related to consultation",
+    "type": "symptom"
+  },
+  {
+    "name": "swelling presence",
+    "type": "symptom"
+  },
+  {
+    "name": "shortness of breath",
+    "type": "symptom"
+  },
+  {
+    "name": "symptoms worsened lying down",
+    "type": "symptom"
+  },
+  {
+    "name": "symptoms worsened by exertion",
+    "type": "symptom"
+  },
+  {
+    "name": "paroxysmal nocturnal dyspnea",
+    "type": "symptom"
+  },
+  {
+    "name": "general malaise",
+    "type": "symptom"
+  },
+  {
+    "name": "swelling location - tibia(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "swelling location - calf(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "swelling location - ankle(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "swelling location - calf(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "swelling location - ankle(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "swelling location - tibia(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - heavy",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - sensitive",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - tedious",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - tugging",
+    "type": "symptom"
+  },
+  {
+    "name": "excessive sweating",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - biceps(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - biceps(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - shoulder(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - shoulder(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - jaw",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - chin",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - scapula(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - scapula(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - triceps(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - triceps(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - lower chest",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - posterior chest wall(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - side of the chest(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - posterior chest wall(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - side of the chest(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - breast(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - breast(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - upper chest",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - ankle(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - ankle(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - calf(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - calf(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - tibia(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - tibia(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - epigastric",
+    "type": "symptom"
+  },
+  {
+    "name": "pain related to consultation",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - a knife stroke",
+    "type": "symptom"
+  },
+  {
+    "name": "pain character - sharp",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - lower chest",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - upper chest",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - breast(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - breast(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain presence - epigastric",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - posterior chest wall(l)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - posterior chest wall(r)",
+    "type": "symptom"
+  },
+  {
+    "name": "pain radiation - thoracic spine",
+    "type": "symptom"
+  },
+  {
+    "name": "symptoms worsened lying down",
+    "type": "symptom"
+  },
+  {
+    "name": "pain worsened by breathing",
+    "type": "symptom"
+  },
+  {
+    "name": "shortness of breath",
+    "type": "symptom"
+  },
+  {
+    "name": "palpitations",
+    "type": "symptom"
+  },
+  {
+    "name": "history osa",
+    "type": "risk_factor"
+  },
+  {
+    "name": "hypertension consultation",
+    "type": "risk_factor"
+  },
+  {
+    "name": "rural living",
+    "type": "risk_factor"
+  },
+  {
+    "name": "family history pancreatic cancer",
+    "type": "risk_factor"
+  },
+  {
+    "name": "poor circulation",
+    "type": "risk_factor"
+  },
+  {
+    "name": "family history lung cancer",
+    "type": "risk_factor"
+  },
+  {
+    "name": "urban living",
+    "type": "risk_factor"
+  },
+  {
+    "name": "hormone therapy",
+    "type": "risk_factor"
+  },
+  {
+    "name": "stimulant drug use",
+    "type": "risk_factor"
+  },
+  {
+    "name": "pregnancy status",
+    "type": "risk_factor"
+  },
+  {
+    "name": "alcohol abuse",
+    "type": "risk_factor"
+  },
+  {
+    "name": "nsaid use",
+    "type": "risk_factor"
+  },
+  {
+    "name": "history depression",
+    "type": "risk_factor"
+  },
+  {
+    "name": "chronic kidney failure",
+    "type": "risk_factor"
+  },
+  {
+    "name": "heart defect",
+    "type": "risk_factor"
+  },
+  {
+    "name": "parkinsons disease",
+    "type": "risk_factor"
+  },
+  {
+    "name": "rheumatoid arthritis",
+    "type": "risk_factor"
+  },
+  {
+    "name": "chronic sinusitis",
+    "type": "risk_factor"
+  },
+  {
+    "name": "copd",
+    "type": "risk_factor"
+  },
+  {
+    "name": "diabetes",
+    "type": "risk_factor"
+  },
+  {
+    "name": "recent travel - south africa",
+    "type": "risk_factor"
+  },
+  {
+    "name": "scombroid risk food",
+    "type": "risk_factor"
+  },
+  {
+    "name": "fibromyalgia",
+    "type": "risk_factor"
+  },
+  {
+    "name": "deviated nasal septum",
+    "type": "risk_factor"
+  },
+  {
+    "name": "crowded living conditions",
+    "type": "risk_factor"
+  },
+  {
+    "name": "history heart attack angina",
+    "type": "risk_factor"
+  },
+  {
+    "name": "unprotected sex",
+    "type": "risk_factor"
+  },
+  {
+    "name": "history head trauma",
+    "type": "risk_factor"
+  },
+  {
+    "name": "recent travel - central america",
+    "type": "risk_factor"
+  },
+  {
+    "name": "gerd",
+    "type": "risk_factor"
+  },
+  {
+    "name": "former smoker",
+    "type": "risk_factor"
+  },
+  {
+    "name": "severe food allergy",
+    "type": "risk_factor"
+  },
+  {
+    "name": "family history asthma",
+    "type": "risk_factor"
+  },
+  {
+    "name": "iv drug use",
+    "type": "risk_factor"
+  },
+  {
+    "name": "anticoagulant use",
+    "type": "risk_factor"
+  },
+  {
+    "name": "immunosuppression",
+    "type": "risk_factor"
+  },
+  {
+    "name": "ibd crohns uc",
+    "type": "risk_factor"
+  },
+  {
+    "name": "hiv infection",
+    "type": "risk_factor"
+  },
+  {
+    "name": "history pneumonia",
+    "type": "risk_factor"
+  },
+  {
+    "name": "high cholesterol",
+    "type": "risk_factor"
+  },
+  {
+    "name": "recent viral infection",
+    "type": "risk_factor"
+  },
+  {
+    "name": "chronic pancreatitis",
+    "type": "risk_factor"
+  },
+  {
+    "name": "contact pertussis",
+    "type": "risk_factor"
+  },
+  {
+    "name": "history spontaneous pneumothorax",
+    "type": "risk_factor"
+  },
+  {
+    "name": "tobacco smoking",
+    "type": "risk_factor"
+  },
+  {
+    "name": "recent antipsychotic use",
+    "type": "risk_factor"
+  },
+  {
+    "name": "hiatal hernia",
+    "type": "risk_factor"
+  },
+  {
+    "name": "caffeine consumption",
+    "type": "risk_factor"
+  },
+  {
+    "name": "recent travel - south east asia",
+    "type": "risk_factor"
+  },
+  {
+    "name": "history hypertension",
+    "type": "risk_factor"
+  },
+  {
+    "name": "nephrotic syndrome",
+    "type": "risk_factor"
+  },
+  {
+    "name": "asian descent",
+    "type": "risk_factor"
+  },
+  {
+    "name": "hyperthyroidism",
+    "type": "risk_factor"
+  },
+  {
+    "name": "prolonged breastfeeding",
+    "type": "risk_factor"
+  },
+  {
+    "name": "regular exercise",
+    "type": "risk_factor"
+  },
+  {
+    "name": "family history myasthenia gravis",
+    "type": "risk_factor"
+  },
+  {
+    "name": "recent travel - west africa",
+    "type": "risk_factor"
+  },
+  {
+    "name": "history sti",
+    "type": "risk_factor"
+  },
+  {
+    "name": "history pericarditis",
+    "type": "risk_factor"
+  },
+  {
+    "name": "recent surgery",
+    "type": "risk_factor"
+  },
+  {
+    "name": "family history anemia",
+    "type": "risk_factor"
+  },
+  {
+    "name": "frequent asthma attacks",
+    "type": "risk_factor"
+  },
+  {
+    "name": "underweight",
+    "type": "risk_factor"
+  },
+  {
+    "name": "dialysis",
+    "type": "risk_factor"
+  },
+  {
+    "name": "vasodilator use",
+    "type": "risk_factor"
+  },
+  {
+    "name": "family history cluster headaches",
+    "type": "risk_factor"
+  },
+  {
+    "name": "endocrine disease",
+    "type": "risk_factor"
+  },
+  {
+    "name": "poor diet",
+    "type": "risk_factor"
+  },
+  {
+    "name": "daycare attendance",
+    "type": "risk_factor"
+  },
+  {
+    "name": "recent travel - north america",
+    "type": "risk_factor"
+  },
+  {
+    "name": "liver cirrhosis",
+    "type": "risk_factor"
+  },
+  {
+    "name": "recent travel - n",
+    "type": "risk_factor"
+  },
+  {
+    "name": "atopy tendency",
+    "type": "risk_factor"
+  },
+  {
+    "name": "heart valve issue",
+    "type": "risk_factor"
+  },
+  {
+    "name": "copd flare ups",
+    "type": "risk_factor"
+  },
+  {
+    "name": "recent psychiatric emergency treatment",
+    "type": "risk_factor"
+  },
+  {
+    "name": "recent travel - south america",
+    "type": "risk_factor"
+  },
+  {
+    "name": "metastatic cancer",
+    "type": "risk_factor"
+  },
+  {
+    "name": "chronic anxiety",
+    "type": "risk_factor"
+  },
+  {
+    "name": "secondhand smoke exposure",
+    "type": "risk_factor"
+  },
+  {
+    "name": "history stroke",
+    "type": "risk_factor"
+  },
+  {
+    "name": "recent immobilization",
+    "type": "risk_factor"
+  },
+  {
+    "name": "recent travel - north africa",
+    "type": "risk_factor"
+  },
+  {
+    "name": "history dvt",
+    "type": "risk_factor"
+  },
+  {
+    "name": "history migraine personal family",
+    "type": "risk_factor"
+  },
+  {
+    "name": "recent travel - asia",
+    "type": "risk_factor"
+  },
+  {
+    "name": "energy drink consumption",
+    "type": "risk_factor"
+  },
+  {
+    "name": "mining work",
+    "type": "risk_factor"
+  },
+  {
+    "name": "stimulant medication use",
+    "type": "risk_factor"
+  },
+  {
+    "name": "active cancer",
+    "type": "risk_factor"
+  },
+  {
+    "name": "family history early cvd",
+    "type": "risk_factor"
+  },
+  {
+    "name": "family history pneumothorax",
+    "type": "risk_factor"
+  },
+  {
+    "name": "history pulmonary edema",
+    "type": "risk_factor"
+  },
+  {
+    "name": "early menarche",
+    "type": "risk_factor"
+  },
+  {
+    "name": "obesity",
+    "type": "risk_factor"
+  },
+  {
+    "name": "vaccination status",
+    "type": "risk_factor"
+  },
+  {
+    "name": "agriculture work",
+    "type": "risk_factor"
+  },
+  {
+    "name": "construction work",
+    "type": "risk_factor"
+  },
+  {
+    "name": "mother asthma",
+    "type": "risk_factor"
+  },
+  {
+    "name": "birth complications",
+    "type": "risk_factor"
+  },
+  {
+    "name": "severe copd",
+    "type": "risk_factor"
+  },
+  {
+    "name": "history croup",
+    "type": "risk_factor"
+  },
+  {
+    "name": "recent travel - europe",
+    "type": "risk_factor"
+  },
+  {
+    "name": "contact similar symptoms",
+    "type": "risk_factor"
+  },
+  {
+    "name": "family history atopy",
+    "type": "risk_factor"
+  },
+  {
+    "name": "ebola contact",
+    "type": "risk_factor"
+  },
+  {
+    "name": "heart failure",
+    "type": "risk_factor"
+  },
+  {
+    "name": "anxiety",
+    "type": "risk_factor"
+  },
+  {
+    "name": "history anemia",
+    "type": "risk_factor"
+  },
+  {
+    "name": "family history psychiatric illness",
+    "type": "risk_factor"
+  },
+  {
+    "name": "corticosteroid use",
+    "type": "risk_factor"
+  },
+  {
+    "name": "osteoporosis",
+    "type": "risk_factor"
+  },
+  {
+    "name": "recent cold",
+    "type": "risk_factor"
+  },
+  {
+    "name": "asthma",
+    "type": "risk_factor"
+  },
+  {
+    "name": "recent travel - caraibes",
+    "type": "risk_factor"
+  },
+  {
+    "name": "history lymph node removal",
+    "type": "risk_factor"
+  },
+  {
+    "name": "asthma hospitalization past year",
+    "type": "risk_factor"
+  },
+  {
+    "name": "nasal polyps",
+    "type": "risk_factor"
+  },
+  {
+    "name": "calcium channel blocker use",
+    "type": "risk_factor"
+  },
+  {
+    "name": "sex with hiv positive partner",
+    "type": "risk_factor"
+  },
+  {
+    "name": "suburban living",
+    "type": "risk_factor"
+  },
+  {
+    "name": "cystic fibrosis",
+    "type": "risk_factor"
+  },
+  {
+    "name": "ear infection treatment",
+    "type": "risk_factor"
+  }
+]

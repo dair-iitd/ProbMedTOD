@@ -1,0 +1,23 @@
+{
+    "dataset_path": "../data/ddxplus/test.jsonl",
+    "tar_path": "./results/ddxplus/qwen3-4b-rag/",
+    "provider": "vLLM",
+    "model_name": "Qwen/Qwen3-4B",
+    "patient_provider": "vLLM",
+    "patient_name":  "Qwen/Qwen3.8-27B",
+    "patient_type": "note",
+    "patient_seed": 0,
+    "doctor_type": "rag",
+    "temperature": 1,
+    "max_tokens": 8192,
+    "mode": "simulate",
+    "disease_path": "../data/ddxplus/diseases.json",
+    "doctor_url": "http://localhost:10000",
+    "patient_url": "http://localhost:9000",
+    "enable_thinking": true,
+    "resume": true,
+    "retriever_url": "http://localhost:8000",
+    "retriever_model": "cambridgeltl/SapBERT-from-PubMedBERT-fulltext",
+    "index_path": "../data/ddxplus/rag_index_sapbert/",
+    "topk": 10
+  }

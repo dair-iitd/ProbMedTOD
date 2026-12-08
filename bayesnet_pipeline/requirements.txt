@@ -1,0 +1,7 @@
+pydantic>=2.10,<3
+pydantic-ai-slim[google]>=1.0,<2
+numpy>=1.26,<3
+scikit-learn>=1.4,<2
+torch>=2.1
+transformers>=4.44,<6
+pytest>=8

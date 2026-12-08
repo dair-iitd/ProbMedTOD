@@ -1,0 +1,698 @@
+[
+  {
+    "name": "Abdominal bloating or distension",
+    "type": "symptom"
+  },
+  {
+    "name": "Abdominal pain or discomfort",
+    "type": "symptom"
+  },
+  {
+    "name": "Abnormal bleeding",
+    "type": "symptom"
+  },
+  {
+    "name": "Agitation",
+    "type": "symptom"
+  },
+  {
+    "name": "Anxiety",
+    "type": "symptom"
+  },
+  {
+    "name": "Arm pain",
+    "type": "symptom"
+  },
+  {
+    "name": "Back pain",
+    "type": "symptom"
+  },
+  {
+    "name": "Bruising or ecchymosis",
+    "type": "symptom"
+  },
+  {
+    "name": "Chest pain",
+    "type": "symptom"
+  },
+  {
+    "name": "Chills",
+    "type": "symptom"
+  },
+  {
+    "name": "Choking sensation",
+    "type": "symptom"
+  },
+  {
+    "name": "Confusion",
+    "type": "symptom"
+  },
+  {
+    "name": "Constipation",
+    "type": "symptom"
+  },
+  {
+    "name": "Cough",
+    "type": "symptom"
+  },
+  {
+    "name": "Dark urine",
+    "type": "symptom"
+  },
+  {
+    "name": "Decreased appetite",
+    "type": "symptom"
+  },
+  {
+    "name": "Diarrhea",
+    "type": "symptom"
+  },
+  {
+    "name": "Difficulty opening eyelids",
+    "type": "symptom"
+  },
+  {
+    "name": "Diplopia",
+    "type": "symptom"
+  },
+  {
+    "name": "Dizziness or lightheadedness",
+    "type": "symptom"
+  },
+  {
+    "name": "Dysarthria",
+    "type": "symptom"
+  },
+  {
+    "name": "Dysphagia",
+    "type": "symptom"
+  },
+  {
+    "name": "Dyspnea",
+    "type": "symptom"
+  },
+  {
+    "name": "Ear pain",
+    "type": "symptom"
+  },
+  {
+    "name": "Edema or swelling",
+    "type": "symptom"
+  },
+  {
+    "name": "Excessive salivation",
+    "type": "symptom"
+  },
+  {
+    "name": "Excessive sweating",
+    "type": "symptom"
+  },
+  {
+    "name": "Excessive tearing",
+    "type": "symptom"
+  },
+  {
+    "name": "Eye pain",
+    "type": "symptom"
+  },
+  {
+    "name": "Eye pruritus",
+    "type": "symptom"
+  },
+  {
+    "name": "Eye redness",
+    "type": "symptom"
+  },
+  {
+    "name": "Facial flushing",
+    "type": "symptom"
+  },
+  {
+    "name": "Facial pain",
+    "type": "symptom"
+  },
+  {
+    "name": "Facial swelling",
+    "type": "symptom"
+  },
+  {
+    "name": "Facial twitching or spasm",
+    "type": "symptom"
+  },
+  {
+    "name": "Facial weakness",
+    "type": "symptom"
+  },
+  {
+    "name": "Fatigue",
+    "type": "symptom"
+  },
+  {
+    "name": "Fear of dying or sense of impending doom",
+    "type": "symptom"
+  },
+  {
+    "name": "Fever",
+    "type": "symptom"
+  },
+  {
+    "name": "Foot numbness or paresthesia",
+    "type": "symptom"
+  },
+  {
+    "name": "Gastrointestinal bleeding",
+    "type": "symptom"
+  },
+  {
+    "name": "Genital lesion",
+    "type": "symptom"
+  },
+  {
+    "name": "Headache",
+    "type": "symptom"
+  },
+  {
+    "name": "Heartburn",
+    "type": "symptom"
+  },
+  {
+    "name": "Hemoptysis",
+    "type": "symptom"
+  },
+  {
+    "name": "Hoarseness",
+    "type": "symptom"
+  },
+  {
+    "name": "Impaired eye movement",
+    "type": "symptom"
+  },
+  {
+    "name": "Involuntary tongue movement",
+    "type": "symptom"
+  },
+  {
+    "name": "Irritability",
+    "type": "symptom"
+  },
+  {
+    "name": "Itchy throat",
+    "type": "symptom"
+  },
+  {
+    "name": "Jaw pain",
+    "type": "symptom"
+  },
+  {
+    "name": "Loss of consciousness",
+    "type": "symptom"
+  },
+  {
+    "name": "Loss of smell",
+    "type": "symptom"
+  },
+  {
+    "name": "Lower extremity numbness or paresthesia",
+    "type": "symptom"
+  },
+  {
+    "name": "Lymphadenopathy",
+    "type": "symptom"
+  },
+  {
+    "name": "Malaise",
+    "type": "symptom"
+  },
+  {
+    "name": "Melena",
+    "type": "symptom"
+  },
+  {
+    "name": "Muscle cramps or spasms",
+    "type": "symptom"
+  },
+  {
+    "name": "Muscle weakness",
+    "type": "symptom"
+  },
+  {
+    "name": "Myalgia",
+    "type": "symptom"
+  },
+  {
+    "name": "Nasal congestion",
+    "type": "symptom"
+  },
+  {
+    "name": "Nasal pruritus",
+    "type": "symptom"
+  },
+  {
+    "name": "Nausea",
+    "type": "symptom"
+  },
+  {
+    "name": "Neck muscle spasm",
+    "type": "symptom"
+  },
+  {
+    "name": "Neck pain",
+    "type": "symptom"
+  },
+  {
+    "name": "Oral lesion",
+    "type": "symptom"
+  },
+  {
+    "name": "Oral pain",
+    "type": "symptom"
+  },
+  {
+    "name": "Oral ulcer",
+    "type": "symptom"
+  },
+  {
+    "name": "Orthopnea",
+    "type": "symptom"
+  },
+  {
+    "name": "Pain",
+    "type": "symptom"
+  },
+  {
+    "name": "Pain exacerbated by coughing",
+    "type": "symptom"
+  },
+  {
+    "name": "Pain exacerbated by straining",
+    "type": "symptom"
+  },
+  {
+    "name": "Pain relieved by leaning forward",
+    "type": "symptom"
+  },
+  {
+    "name": "Painful rash",
+    "type": "symptom"
+  },
+  {
+    "name": "Pale or clay-colored stool",
+    "type": "symptom"
+  },
+  {
+    "name": "Pallor",
+    "type": "symptom"
+  },
+  {
+    "name": "Palpitations",
+    "type": "symptom"
+  },
+  {
+    "name": "Paresthesia",
+    "type": "symptom"
+  },
+  {
+    "name": "Paroxysmal nocturnal dyspnea",
+    "type": "symptom"
+  },
+  {
+    "name": "Pelvic pain",
+    "type": "symptom"
+  },
+  {
+    "name": "Peripheral edema",
+    "type": "symptom"
+  },
+  {
+    "name": "Presyncope",
+    "type": "symptom"
+  },
+  {
+    "name": "Pruritus",
+    "type": "symptom"
+  },
+  {
+    "name": "Ptosis",
+    "type": "symptom"
+  },
+  {
+    "name": "Rash",
+    "type": "symptom"
+  },
+  {
+    "name": "Rhinorrhea or nasal discharge",
+    "type": "symptom"
+  },
+  {
+    "name": "Seizure",
+    "type": "symptom"
+  },
+  {
+    "name": "Sense of impending doom",
+    "type": "symptom"
+  },
+  {
+    "name": "Shortness of breath",
+    "type": "symptom"
+  },
+  {
+    "name": "Shoulder pain",
+    "type": "symptom"
+  },
+  {
+    "name": "Skin lesion",
+    "type": "symptom"
+  },
+  {
+    "name": "Skin pain",
+    "type": "symptom"
+  },
+  {
+    "name": "Skin rash",
+    "type": "symptom"
+  },
+  {
+    "name": "Sore throat",
+    "type": "symptom"
+  },
+  {
+    "name": "Speech difficulty",
+    "type": "symptom"
+  },
+  {
+    "name": "Stridor",
+    "type": "symptom"
+  },
+  {
+    "name": "Syncope",
+    "type": "symptom"
+  },
+  {
+    "name": "Taste disturbance",
+    "type": "symptom"
+  },
+  {
+    "name": "Unintentional weight loss",
+    "type": "symptom"
+  },
+  {
+    "name": "Upper extremity numbness or paresthesia",
+    "type": "symptom"
+  },
+  {
+    "name": "Upper extremity weakness",
+    "type": "symptom"
+  },
+  {
+    "name": "Vomiting",
+    "type": "symptom"
+  },
+  {
+    "name": "Wheezing",
+    "type": "symptom"
+  },
+  {
+    "name": "Wrist pain",
+    "type": "symptom"
+  },
+  {
+    "name": "Allergen exposure",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Daycare or childcare exposure",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Ebola virus exposure",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Exposure to infectious illness",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Food allergen exposure",
+    "type": "risk_factor"
+  },
+  {
+    "name": "HIV exposure",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Occupational exposure",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Pertussis exposure",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Secondhand smoke exposure",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Family history of allergy",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Family history of anemia",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Family history of asthma",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Family history of cardiovascular disease",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Family history of eczema",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Family history of headache disorder",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Family history of lung cancer",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Family history of myasthenia gravis",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Family history of pancreatic cancer",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Family history of pneumothorax",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Family history of psychiatric disorder",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Caffeine consumption",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Excessive alcohol use",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Intravenous drug use",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Physical exercise",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Stimulant use",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Tobacco smoking",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Unhealthy diet",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Unprotected sexual intercourse",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Anxiety disorder",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Asthma",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Chronic kidney disease",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Chronic obstructive pulmonary disease",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Congenital heart disease",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Cystic fibrosis",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Deviated nasal septum",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Diabetes mellitus",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Dyslipidemia",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Endocrine disorder",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Food allergy",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Gastroesophageal reflux disease",
+    "type": "risk_factor"
+  },
+  {
+    "name": "HIV infection",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Heart failure",
+    "type": "risk_factor"
+  },
+  {
+    "name": "History of atopic or allergic conditions",
+    "type": "risk_factor"
+  },
+  {
+    "name": "History of chronic obstructive pulmonary disease",
+    "type": "risk_factor"
+  },
+  {
+    "name": "History of deep vein thrombosis",
+    "type": "risk_factor"
+  },
+  {
+    "name": "History of hospitalization",
+    "type": "risk_factor"
+  },
+  {
+    "name": "History of malignancy",
+    "type": "risk_factor"
+  },
+  {
+    "name": "History of myocardial infarction",
+    "type": "risk_factor"
+  },
+  {
+    "name": "History of pancreatitis",
+    "type": "risk_factor"
+  },
+  {
+    "name": "History of pneumonia",
+    "type": "risk_factor"
+  },
+  {
+    "name": "History of pneumothorax",
+    "type": "risk_factor"
+  },
+  {
+    "name": "History of preterm birth",
+    "type": "risk_factor"
+  },
+  {
+    "name": "History of recent surgery",
+    "type": "risk_factor"
+  },
+  {
+    "name": "History of recent viral infection",
+    "type": "risk_factor"
+  },
+  {
+    "name": "History of upper respiratory tract infection",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Hypertension",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Hyperthyroidism",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Immunocompromised state",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Inflammatory bowel disease",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Metastatic cancer",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Nasal polyps",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Obesity",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Obstructive sleep apnea",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Osteoporosis",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Peripheral vascular disease",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Prolonged immobility",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Rheumatoid arthritis",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Underweight",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Valvular heart disease",
+    "type": "risk_factor"
+  },
+  {
+    "name": "Recent travel",
+    "type": "risk_factor"
+  }
+]

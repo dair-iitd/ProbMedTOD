@@ -1,0 +1,1927 @@
+{
+  "diseases": [
+    {
+      "name": "spontaneous pneumothorax",
+      "icd_code": "J93"
+    },
+    {
+      "name": "cluster headache",
+      "icd_code": "G44.009"
+    },
+    {
+      "name": "boerhaave",
+      "icd_code": "K22.3"
+    },
+    {
+      "name": "spontaneous rib fracture",
+      "icd_code": "S22.9"
+    },
+    {
+      "name": "gerd",
+      "icd_code": "K21"
+    },
+    {
+      "name": "hiv (initial infection)",
+      "icd_code": "B20"
+    },
+    {
+      "name": "anemia",
+      "icd_code": "D64.9"
+    },
+    {
+      "name": "viral pharyngitis",
+      "icd_code": "J02.9"
+    },
+    {
+      "name": "inguinal hernia",
+      "icd_code": "K40"
+    },
+    {
+      "name": "myasthenia gravis",
+      "icd_code": "G70.0"
+    },
+    {
+      "name": "whooping cough",
+      "icd_code": "A37"
+    },
+    {
+      "name": "anaphylaxis",
+      "icd_code": "T78.0"
+    },
+    {
+      "name": "epiglottitis",
+      "icd_code": "J05.1"
+    },
+    {
+      "name": "guillain-barré syndrome",
+      "icd_code": "G61.0"
+    },
+    {
+      "name": "acute laryngitis",
+      "icd_code": "J04.0"
+    },
+    {
+      "name": "croup",
+      "icd_code": "J05.0"
+    },
+    {
+      "name": "psvt",
+      "icd_code": "I47.1"
+    },
+    {
+      "name": "atrial fibrillation",
+      "icd_code": "I48.91"
+    },
+    {
+      "name": "bronchiectasis",
+      "icd_code": "J47"
+    },
+    {
+      "name": "allergic sinusitis",
+      "icd_code": "J30"
+    },
+    {
+      "name": "chagas",
+      "icd_code": "B57"
+    },
+    {
+      "name": "scombroid food poisoning",
+      "icd_code": "T61.1"
+    },
+    {
+      "name": "myocarditis",
+      "icd_code": "I51.4"
+    },
+    {
+      "name": "larygospasm",
+      "icd_code": "J38.5"
+    },
+    {
+      "name": "acute dystonic reactions",
+      "icd_code": "G24.02"
+    },
+    {
+      "name": "localized edema",
+      "icd_code": "R60.0"
+    },
+    {
+      "name": "sle",
+      "icd_code": "M34"
+    },
+    {
+      "name": "tuberculosis",
+      "icd_code": "A15"
+    },
+    {
+      "name": "unstable angina",
+      "icd_code": "I20.0"
+    },
+    {
+      "name": "stable angina",
+      "icd_code": "I20.9"
+    },
+    {
+      "name": "ebola",
+      "icd_code": "A98.4"
+    },
+    {
+      "name": "acute otitis media",
+      "icd_code": "H66.90"
+    },
+    {
+      "name": "panic attack",
+      "icd_code": "F41"
+    },
+    {
+      "name": "bronchospasm / acute asthma exacerbation",
+      "icd_code": "J45"
+    },
+    {
+      "name": "bronchitis",
+      "icd_code": "J40"
+    },
+    {
+      "name": "acute copd exacerbation / infection",
+      "icd_code": "J44.1"
+    },
+    {
+      "name": "pulmonary embolism",
+      "icd_code": "I26"
+    },
+    {
+      "name": "urti",
+      "icd_code": "J06.9"
+    },
+    {
+      "name": "influenza",
+      "icd_code": "J11.1"
+    },
+    {
+      "name": "pneumonia",
+      "icd_code": "J17, J18"
+    },
+    {
+      "name": "acute rhinosinusitis",
+      "icd_code": "J01"
+    },
+    {
+      "name": "chronic rhinosinusitis",
+      "icd_code": "J32"
+    },
+    {
+      "name": "bronchiolitis",
+      "icd_code": "J21"
+    },
+    {
+      "name": "pulmonary neoplasm",
+      "icd_code": "C34"
+    },
+    {
+      "name": "possible nstemi / stemi",
+      "icd_code": "I21"
+    },
+    {
+      "name": "sarcoidosis",
+      "icd_code": "D86"
+    },
+    {
+      "name": "pancreatic neoplasm",
+      "icd_code": "C25"
+    },
+    {
+      "name": "acute pulmonary edema",
+      "icd_code": "J81.0"
+    },
+    {
+      "name": "pericarditis",
+      "icd_code": "I30"
+    }
+  ],
+  "symptoms": [
+    {
+      "name": "Abdominal bloating or distension"
+    },
+    {
+      "name": "Abdominal pain or discomfort"
+    },
+    {
+      "name": "Abnormal bleeding"
+    },
+    {
+      "name": "Agitation"
+    },
+    {
+      "name": "Anxiety"
+    },
+    {
+      "name": "Arm pain"
+    },
+    {
+      "name": "Back pain"
+    },
+    {
+      "name": "Bruising or ecchymosis"
+    },
+    {
+      "name": "Chest pain"
+    },
+    {
+      "name": "Chills"
+    },
+    {
+      "name": "Choking sensation"
+    },
+    {
+      "name": "Confusion"
+    },
+    {
+      "name": "Constipation"
+    },
+    {
+      "name": "Cough"
+    },
+    {
+      "name": "Dark urine"
+    },
+    {
+      "name": "Decreased appetite"
+    },
+    {
+      "name": "Diarrhea"
+    },
+    {
+      "name": "Difficulty opening eyelids"
+    },
+    {
+      "name": "Diplopia"
+    },
+    {
+      "name": "Dizziness or lightheadedness"
+    },
+    {
+      "name": "Dysarthria"
+    },
+    {
+      "name": "Dysphagia"
+    },
+    {
+      "name": "Dyspnea"
+    },
+    {
+      "name": "Ear pain"
+    },
+    {
+      "name": "Edema or swelling"
+    },
+    {
+      "name": "Excessive salivation"
+    },
+    {
+      "name": "Excessive sweating"
+    },
+    {
+      "name": "Excessive tearing"
+    },
+    {
+      "name": "Eye pain"
+    },
+    {
+      "name": "Eye pruritus"
+    },
+    {
+      "name": "Eye redness"
+    },
+    {
+      "name": "Facial flushing"
+    },
+    {
+      "name": "Facial pain"
+    },
+    {
+      "name": "Facial swelling"
+    },
+    {
+      "name": "Facial twitching or spasm"
+    },
+    {
+      "name": "Facial weakness"
+    },
+    {
+      "name": "Fatigue"
+    },
+    {
+      "name": "Fear of dying or sense of impending doom"
+    },
+    {
+      "name": "Fever"
+    },
+    {
+      "name": "Foot numbness or paresthesia"
+    },
+    {
+      "name": "Gastrointestinal bleeding"
+    },
+    {
+      "name": "Genital lesion"
+    },
+    {
+      "name": "Headache"
+    },
+    {
+      "name": "Heartburn"
+    },
+    {
+      "name": "Hemoptysis"
+    },
+    {
+      "name": "Hoarseness"
+    },
+    {
+      "name": "Impaired eye movement"
+    },
+    {
+      "name": "Involuntary tongue movement"
+    },
+    {
+      "name": "Irritability"
+    },
+    {
+      "name": "Itchy throat"
+    },
+    {
+      "name": "Jaw pain"
+    },
+    {
+      "name": "Loss of consciousness"
+    },
+    {
+      "name": "Loss of smell"
+    },
+    {
+      "name": "Lower extremity numbness or paresthesia"
+    },
+    {
+      "name": "Lymphadenopathy"
+    },
+    {
+      "name": "Malaise"
+    },
+    {
+      "name": "Melena"
+    },
+    {
+      "name": "Muscle cramps or spasms"
+    },
+    {
+      "name": "Muscle weakness"
+    },
+    {
+      "name": "Myalgia"
+    },
+    {
+      "name": "Nasal congestion"
+    },
+    {
+      "name": "Nasal pruritus"
+    },
+    {
+      "name": "Nausea"
+    },
+    {
+      "name": "Neck muscle spasm"
+    },
+    {
+      "name": "Neck pain"
+    },
+    {
+      "name": "Oral lesion"
+    },
+    {
+      "name": "Oral pain"
+    },
+    {
+      "name": "Oral ulcer"
+    },
+    {
+      "name": "Orthopnea"
+    },
+    {
+      "name": "Pain"
+    },
+    {
+      "name": "Pain exacerbated by coughing"
+    },
+    {
+      "name": "Pain exacerbated by straining"
+    },
+    {
+      "name": "Pain relieved by leaning forward"
+    },
+    {
+      "name": "Painful rash"
+    },
+    {
+      "name": "Pale or clay-colored stool"
+    },
+    {
+      "name": "Pallor"
+    },
+    {
+      "name": "Palpitations"
+    },
+    {
+      "name": "Paresthesia"
+    },
+    {
+      "name": "Paroxysmal nocturnal dyspnea"
+    },
+    {
+      "name": "Pelvic pain"
+    },
+    {
+      "name": "Peripheral edema"
+    },
+    {
+      "name": "Presyncope"
+    },
+    {
+      "name": "Pruritus"
+    },
+    {
+      "name": "Ptosis"
+    },
+    {
+      "name": "Rash"
+    },
+    {
+      "name": "Rhinorrhea or nasal discharge"
+    },
+    {
+      "name": "Seizure"
+    },
+    {
+      "name": "Sense of impending doom"
+    },
+    {
+      "name": "Shortness of breath"
+    },
+    {
+      "name": "Shoulder pain"
+    },
+    {
+      "name": "Skin lesion"
+    },
+    {
+      "name": "Skin pain"
+    },
+    {
+      "name": "Skin rash"
+    },
+    {
+      "name": "Sore throat"
+    },
+    {
+      "name": "Speech difficulty"
+    },
+    {
+      "name": "Stridor"
+    },
+    {
+      "name": "Syncope"
+    },
+    {
+      "name": "Taste disturbance"
+    },
+    {
+      "name": "Unintentional weight loss"
+    },
+    {
+      "name": "Upper extremity numbness or paresthesia"
+    },
+    {
+      "name": "Upper extremity weakness"
+    },
+    {
+      "name": "Vomiting"
+    },
+    {
+      "name": "Wheezing"
+    },
+    {
+      "name": "Wrist pain"
+    }
+  ],
+  "risk_factors": [
+    {
+      "name": "Allergen exposure",
+      "type": "exposure"
+    },
+    {
+      "name": "Daycare or childcare exposure",
+      "type": "exposure"
+    },
+    {
+      "name": "Ebola virus exposure",
+      "type": "exposure"
+    },
+    {
+      "name": "Exposure to infectious illness",
+      "type": "exposure"
+    },
+    {
+      "name": "Food allergen exposure",
+      "type": "exposure"
+    },
+    {
+      "name": "HIV exposure",
+      "type": "exposure"
+    },
+    {
+      "name": "Occupational exposure",
+      "type": "exposure"
+    },
+    {
+      "name": "Pertussis exposure",
+      "type": "exposure"
+    },
+    {
+      "name": "Secondhand smoke exposure",
+      "type": "exposure"
+    },
+    {
+      "name": "Family history of allergy",
+      "type": "family history"
+    },
+    {
+      "name": "Family history of anemia",
+      "type": "family history"
+    },
+    {
+      "name": "Family history of asthma",
+      "type": "family history"
+    },
+    {
+      "name": "Family history of cardiovascular disease",
+      "type": "family history"
+    },
+    {
+      "name": "Family history of eczema",
+      "type": "family history"
+    },
+    {
+      "name": "Family history of headache disorder",
+      "type": "family history"
+    },
+    {
+      "name": "Family history of lung cancer",
+      "type": "family history"
+    },
+    {
+      "name": "Family history of myasthenia gravis",
+      "type": "family history"
+    },
+    {
+      "name": "Family history of pancreatic cancer",
+      "type": "family history"
+    },
+    {
+      "name": "Family history of pneumothorax",
+      "type": "family history"
+    },
+    {
+      "name": "Family history of psychiatric disorder",
+      "type": "family history"
+    },
+    {
+      "name": "Caffeine consumption",
+      "type": "habit"
+    },
+    {
+      "name": "Excessive alcohol use",
+      "type": "habit"
+    },
+    {
+      "name": "Intravenous drug use",
+      "type": "habit"
+    },
+    {
+      "name": "Physical exercise",
+      "type": "habit"
+    },
+    {
+      "name": "Stimulant use",
+      "type": "habit"
+    },
+    {
+      "name": "Tobacco smoking",
+      "type": "habit"
+    },
+    {
+      "name": "Unhealthy diet",
+      "type": "habit"
+    },
+    {
+      "name": "Unprotected sexual intercourse",
+      "type": "habit"
+    },
+    {
+      "name": "Anxiety disorder",
+      "type": "past medical history"
+    },
+    {
+      "name": "Asthma",
+      "type": "past medical history"
+    },
+    {
+      "name": "Chronic kidney disease",
+      "type": "past medical history"
+    },
+    {
+      "name": "Chronic obstructive pulmonary disease",
+      "type": "past medical history"
+    },
+    {
+      "name": "Congenital heart disease",
+      "type": "past medical history"
+    },
+    {
+      "name": "Cystic fibrosis",
+      "type": "past medical history"
+    },
+    {
+      "name": "Deviated nasal septum",
+      "type": "past medical history"
+    },
+    {
+      "name": "Diabetes mellitus",
+      "type": "past medical history"
+    },
+    {
+      "name": "Dyslipidemia",
+      "type": "past medical history"
+    },
+    {
+      "name": "Endocrine disorder",
+      "type": "past medical history"
+    },
+    {
+      "name": "Food allergy",
+      "type": "past medical history"
+    },
+    {
+      "name": "Gastroesophageal reflux disease",
+      "type": "past medical history"
+    },
+    {
+      "name": "HIV infection",
+      "type": "past medical history"
+    },
+    {
+      "name": "Heart failure",
+      "type": "past medical history"
+    },
+    {
+      "name": "History of atopic or allergic conditions",
+      "type": "past medical history"
+    },
+    {
+      "name": "History of chronic obstructive pulmonary disease",
+      "type": "past medical history"
+    },
+    {
+      "name": "History of deep vein thrombosis",
+      "type": "past medical history"
+    },
+    {
+      "name": "History of hospitalization",
+      "type": "past medical history"
+    },
+    {
+      "name": "History of malignancy",
+      "type": "past medical history"
+    },
+    {
+      "name": "History of myocardial infarction",
+      "type": "past medical history"
+    },
+    {
+      "name": "History of pancreatitis",
+      "type": "past medical history"
+    },
+    {
+      "name": "History of pneumonia",
+      "type": "past medical history"
+    },
+    {
+      "name": "History of pneumothorax",
+      "type": "past medical history"
+    },
+    {
+      "name": "History of preterm birth",
+      "type": "past medical history"
+    },
+    {
+      "name": "History of recent surgery",
+      "type": "past medical history"
+    },
+    {
+      "name": "History of recent viral infection",
+      "type": "past medical history"
+    },
+    {
+      "name": "History of upper respiratory tract infection",
+      "type": "past medical history"
+    },
+    {
+      "name": "Hypertension",
+      "type": "past medical history"
+    },
+    {
+      "name": "Hyperthyroidism",
+      "type": "past medical history"
+    },
+    {
+      "name": "Immunocompromised state",
+      "type": "past medical history"
+    },
+    {
+      "name": "Inflammatory bowel disease",
+      "type": "past medical history"
+    },
+    {
+      "name": "Metastatic cancer",
+      "type": "past medical history"
+    },
+    {
+      "name": "Nasal polyps",
+      "type": "past medical history"
+    },
+    {
+      "name": "Obesity",
+      "type": "past medical history"
+    },
+    {
+      "name": "Obstructive sleep apnea",
+      "type": "past medical history"
+    },
+    {
+      "name": "Osteoporosis",
+      "type": "past medical history"
+    },
+    {
+      "name": "Peripheral vascular disease",
+      "type": "past medical history"
+    },
+    {
+      "name": "Prolonged immobility",
+      "type": "past medical history"
+    },
+    {
+      "name": "Rheumatoid arthritis",
+      "type": "past medical history"
+    },
+    {
+      "name": "Underweight",
+      "type": "past medical history"
+    },
+    {
+      "name": "Valvular heart disease",
+      "type": "past medical history"
+    },
+    {
+      "name": "Recent travel",
+      "type": "travel history"
+    }
+  ],
+  "priors": {
+    "spontaneous pneumothorax": 0.0004,
+    "cluster headache": 0.1,
+    "boerhaave": 0.0001,
+    "spontaneous rib fracture": 0.0035,
+    "gerd": 14.0,
+    "hiv (initial infection)": 0.002,
+    "anemia": 24.0,
+    "viral pharyngitis": 1.4,
+    "inguinal hernia": 2.5,
+    "myasthenia gravis": 0.02,
+    "whooping cough": 0.03,
+    "anaphylaxis": 0.0001,
+    "epiglottitis": 0.0001,
+    "guillain-barré syndrome": 0.001,
+    "acute laryngitis": 0.3,
+    "croup": 0.0001,
+    "psvt": 0.225,
+    "atrial fibrillation": 2.0,
+    "bronchiectasis": 0.27,
+    "allergic sinusitis": 4.5,
+    "chagas": 0.095,
+    "scombroid food poisoning": 0.0001,
+    "myocarditis": 0.006,
+    "larygospasm": 0.0001,
+    "acute dystonic reactions": 0.0001,
+    "localized edema": 6.0,
+    "sle": 0.065,
+    "tuberculosis": 0.2,
+    "unstable angina": 0.005,
+    "stable angina": 3.0,
+    "ebola": 0.0,
+    "acute otitis media": 0.012,
+    "panic attack": 3.0,
+    "bronchospasm / acute asthma exacerbation": 0.055,
+    "bronchitis": 3.5,
+    "acute copd exacerbation / infection": 0.15,
+    "pulmonary embolism": 0.015,
+    "urti": 5.0,
+    "influenza": 0.2,
+    "pneumonia": 0.08,
+    "acute rhinosinusitis": 1.0,
+    "chronic rhinosinusitis": 8.0,
+    "bronchiolitis": 0.012,
+    "pulmonary neoplasm": 0.2,
+    "possible nstemi / stemi": 0.0035,
+    "sarcoidosis": 0.035,
+    "pancreatic neoplasm": 0.032,
+    "acute pulmonary edema": 0.005,
+    "pericarditis": 0.005
+  },
+  "disease_to_symptoms": {
+    "spontaneous pneumothorax": {
+      "Anxiety": 65.0,
+      "Chest pain": 88.0,
+      "Dyspnea": 85.0,
+      "Fatigue": 30.0,
+      "Pain": 90.0,
+      "Shortness of breath": 83.0
+    },
+    "cluster headache": {
+      "Edema or swelling": 60.0,
+      "Excessive sweating": 38.0,
+      "Excessive tearing": 87.0,
+      "Eye pain": 95.0,
+      "Eye redness": 75.0,
+      "Facial flushing": 30.0,
+      "Facial pain": 95.0,
+      "Facial swelling": 52.0,
+      "Headache": 100.0,
+      "Nasal congestion": 72.0,
+      "Neck pain": 48.0,
+      "Pain": 100.0,
+      "Ptosis": 65.0,
+      "Rhinorrhea or nasal discharge": 68.0
+    },
+    "boerhaave": {
+      "Back pain": 45.0,
+      "Chest pain": 82.0,
+      "Cough": 25.0,
+      "Dysphagia": 35.0,
+      "Dyspnea": 70.0,
+      "Edema or swelling": 35.0,
+      "Excessive sweating": 55.0,
+      "Fever": 55.0,
+      "Nausea": 80.0,
+      "Neck pain": 25.0,
+      "Pain": 94.0,
+      "Shortness of breath": 65.0,
+      "Shoulder pain": 30.0,
+      "Vomiting": 78.0
+    },
+    "spontaneous rib fracture": {
+      "Bruising or ecchymosis": 18.0,
+      "Chest pain": 96.0,
+      "Dyspnea": 45.0,
+      "Edema or swelling": 35.0,
+      "Pain": 95.0,
+      "Pain exacerbated by coughing": 95.0,
+      "Shortness of breath": 52.0
+    },
+    "gerd": {
+      "Chest pain": 45.0,
+      "Cough": 30.0,
+      "Dysphagia": 32.0,
+      "Gastrointestinal bleeding": 4.0,
+      "Heartburn": 82.0,
+      "Hoarseness": 20.0,
+      "Melena": 2.0,
+      "Pain": 85.0,
+      "Sore throat": 25.0,
+      "Wheezing": 14.0
+    },
+    "hiv (initial infection)": {
+      "Chills": 55.0,
+      "Decreased appetite": 52.0,
+      "Diarrhea": 30.0,
+      "Excessive sweating": 50.0,
+      "Fatigue": 72.0,
+      "Fever": 80.0,
+      "Genital lesion": 8.0,
+      "Headache": 55.0,
+      "Lymphadenopathy": 60.0,
+      "Myalgia": 55.0,
+      "Oral ulcer": 25.0,
+      "Rash": 55.0,
+      "Skin rash": 55.0,
+      "Sore throat": 55.0
+    },
+    "anemia": {
+      "Agitation": 6.0,
+      "Chest pain": 14.0,
+      "Confusion": 10.0,
+      "Dark urine": 5.0,
+      "Dizziness or lightheadedness": 50.0,
+      "Dyspnea": 50.0,
+      "Excessive sweating": 12.0,
+      "Fatigue": 80.0,
+      "Foot numbness or paresthesia": 10.0,
+      "Muscle cramps or spasms": 20.0,
+      "Muscle weakness": 60.0,
+      "Pain": 30.0,
+      "Pallor": 55.0,
+      "Presyncope": 35.0,
+      "Shortness of breath": 50.0
+    },
+    "viral pharyngitis": {
+      "Abdominal pain or discomfort": 8.0,
+      "Cough": 60.0,
+      "Dysphagia": 75.0,
+      "Dyspnea": 5.0,
+      "Ear pain": 30.0,
+      "Edema or swelling": 60.0,
+      "Fatigue": 70.0,
+      "Fever": 42.0,
+      "Headache": 52.0,
+      "Hoarseness": 35.0,
+      "Lymphadenopathy": 50.0,
+      "Nasal congestion": 65.0,
+      "Neck pain": 38.0,
+      "Pain": 95.0,
+      "Rhinorrhea or nasal discharge": 65.0,
+      "Sore throat": 96.0
+    },
+    "inguinal hernia": {
+      "Abdominal pain or discomfort": 70.0,
+      "Edema or swelling": 94.0,
+      "Pain": 70.0,
+      "Pain exacerbated by coughing": 60.0,
+      "Pain exacerbated by straining": 70.0,
+      "Pelvic pain": 40.0,
+      "Vomiting": 4.0
+    },
+    "myasthenia gravis": {
+      "Diplopia": 72.0,
+      "Dysarthria": 52.0,
+      "Dysphagia": 52.0,
+      "Dyspnea": 35.0,
+      "Facial weakness": 70.0,
+      "Fatigue": 82.0,
+      "Impaired eye movement": 75.0,
+      "Muscle weakness": 98.0,
+      "Ptosis": 85.0,
+      "Shortness of breath": 35.0,
+      "Speech difficulty": 48.0,
+      "Upper extremity weakness": 65.0
+    },
+    "whooping cough": {
+      "Cough": 99.0,
+      "Dyspnea": 58.0,
+      "Facial flushing": 60.0,
+      "Pain": 78.0,
+      "Pain exacerbated by coughing": 72.0,
+      "Rhinorrhea or nasal discharge": 75.0,
+      "Seizure": 1.0,
+      "Shortness of breath": 65.0,
+      "Sore throat": 42.0,
+      "Vomiting": 42.0
+    },
+    "anaphylaxis": {
+      "Abdominal pain or discomfort": 30.0,
+      "Anxiety": 58.0,
+      "Cough": 45.0,
+      "Diarrhea": 20.0,
+      "Dizziness or lightheadedness": 35.0,
+      "Dysarthria": 20.0,
+      "Dysphagia": 32.0,
+      "Dyspnea": 65.0,
+      "Edema or swelling": 70.0,
+      "Facial swelling": 55.0,
+      "Hoarseness": 25.0,
+      "Loss of consciousness": 18.0,
+      "Nasal congestion": 25.0,
+      "Nausea": 32.0,
+      "Pain": 45.0,
+      "Palpitations": 40.0,
+      "Presyncope": 35.0,
+      "Pruritus": 85.0,
+      "Rash": 85.0,
+      "Shortness of breath": 70.0,
+      "Skin rash": 88.0,
+      "Speech difficulty": 35.0,
+      "Stridor": 20.0,
+      "Syncope": 22.0,
+      "Vomiting": 28.0,
+      "Wheezing": 48.0
+    },
+    "epiglottitis": {
+      "Agitation": 25.0,
+      "Dysphagia": 90.0,
+      "Dyspnea": 68.0,
+      "Edema or swelling": 80.0,
+      "Excessive salivation": 35.0,
+      "Fatigue": 55.0,
+      "Fever": 65.0,
+      "Hoarseness": 55.0,
+      "Irritability": 20.0,
+      "Pain": 97.0,
+      "Pallor": 18.0,
+      "Shortness of breath": 65.0,
+      "Sore throat": 95.0,
+      "Stridor": 30.0
+    },
+    "guillain-barré syndrome": {
+      "Anxiety": 68.0,
+      "Back pain": 60.0,
+      "Diplopia": 16.0,
+      "Dysarthria": 35.0,
+      "Dysphagia": 40.0,
+      "Dyspnea": 35.0,
+      "Facial weakness": 55.0,
+      "Fatigue": 75.0,
+      "Foot numbness or paresthesia": 80.0,
+      "Lower extremity numbness or paresthesia": 85.0,
+      "Muscle weakness": 98.0,
+      "Myalgia": 60.0,
+      "Pain": 75.0,
+      "Paresthesia": 80.0,
+      "Shortness of breath": 35.0,
+      "Speech difficulty": 40.0,
+      "Upper extremity numbness or paresthesia": 73.0,
+      "Upper extremity weakness": 78.0
+    },
+    "acute laryngitis": {
+      "Cough": 78.0,
+      "Dysphagia": 35.0,
+      "Dyspnea": 10.0,
+      "Excessive salivation": 2.0,
+      "Fever": 18.0,
+      "Hemoptysis": 3.0,
+      "Hoarseness": 96.0,
+      "Itchy throat": 60.0,
+      "Pain": 78.0,
+      "Shortness of breath": 12.0,
+      "Speech difficulty": 95.0,
+      "Stridor": 4.0
+    },
+    "croup": {
+      "Agitation": 20.0,
+      "Cough": 97.0,
+      "Dysphagia": 22.0,
+      "Dyspnea": 70.0,
+      "Excessive salivation": 4.0,
+      "Fever": 55.0,
+      "Hoarseness": 88.0,
+      "Irritability": 25.0,
+      "Pallor": 12.0,
+      "Rhinorrhea or nasal discharge": 75.0,
+      "Shortness of breath": 70.0,
+      "Stridor": 58.0
+    },
+    "psvt": {
+      "Anxiety": 70.0,
+      "Chest pain": 38.0,
+      "Dizziness or lightheadedness": 65.0,
+      "Dyspnea": 50.0,
+      "Loss of consciousness": 15.0,
+      "Palpitations": 96.0,
+      "Presyncope": 58.0,
+      "Shortness of breath": 52.0,
+      "Syncope": 15.0
+    },
+    "atrial fibrillation": {
+      "Chest pain": 28.0,
+      "Dizziness or lightheadedness": 40.0,
+      "Dyspnea": 56.0,
+      "Fatigue": 60.0,
+      "Pain": 20.0,
+      "Palpitations": 65.0,
+      "Presyncope": 28.0,
+      "Shortness of breath": 55.0,
+      "Syncope": 10.0
+    },
+    "bronchiectasis": {
+      "Abnormal bleeding": 53.0,
+      "Chest pain": 31.0,
+      "Cough": 94.0,
+      "Dyspnea": 73.0,
+      "Excessive sweating": 22.0,
+      "Fatigue": 72.0,
+      "Fever": 22.0,
+      "Hemoptysis": 48.0,
+      "Pain": 40.0,
+      "Pallor": 14.0,
+      "Shortness of breath": 75.0,
+      "Unintentional weight loss": 23.0,
+      "Wheezing": 60.0
+    },
+    "allergic sinusitis": {
+      "Cough": 45.0,
+      "Excessive tearing": 55.0,
+      "Eye pruritus": 60.0,
+      "Eye redness": 52.0,
+      "Nasal congestion": 90.0,
+      "Nasal pruritus": 75.0,
+      "Pruritus": 75.0,
+      "Rhinorrhea or nasal discharge": 88.0
+    },
+    "chagas": {
+      "Abdominal pain or discomfort": 22.0,
+      "Constipation": 18.0,
+      "Dysphagia": 12.0,
+      "Edema or swelling": 28.0,
+      "Fever": 15.0,
+      "Lymphadenopathy": 8.0,
+      "Malaise": 45.0,
+      "Pain": 35.0,
+      "Palpitations": 28.0,
+      "Skin lesion": 8.0
+    },
+    "scombroid food poisoning": {},
+    "myocarditis": {
+      "Chest pain": 80.0,
+      "Diarrhea": 14.0,
+      "Dyspnea": 65.0,
+      "Edema or swelling": 22.0,
+      "Fatigue": 70.0,
+      "Fever": 55.0,
+      "Headache": 24.0,
+      "Loss of consciousness": 10.0,
+      "Myalgia": 40.0,
+      "Pain": 85.0,
+      "Pallor": 22.0,
+      "Peripheral edema": 22.0,
+      "Rash": 5.0,
+      "Shortness of breath": 65.0,
+      "Skin rash": 5.0,
+      "Sore throat": 22.0,
+      "Syncope": 10.0
+    },
+    "larygospasm": {
+      "Choking sensation": 92.0,
+      "Cough": 70.0,
+      "Dyspnea": 96.0,
+      "Hoarseness": 60.0,
+      "Shortness of breath": 95.0,
+      "Speech difficulty": 92.0,
+      "Stridor": 85.0
+    },
+    "acute dystonic reactions": {
+      "Difficulty opening eyelids": 12.0,
+      "Dysarthria": 52.0,
+      "Dysphagia": 25.0,
+      "Excessive salivation": 30.0,
+      "Facial twitching or spasm": 42.0,
+      "Hoarseness": 8.0,
+      "Involuntary tongue movement": 30.0,
+      "Jaw pain": 35.0,
+      "Muscle cramps or spasms": 97.0,
+      "Neck muscle spasm": 60.0,
+      "Neck pain": 60.0,
+      "Pain": 78.0,
+      "Speech difficulty": 45.0
+    },
+    "localized edema": {
+      "Edema or swelling": 100.0,
+      "Facial swelling": 12.0,
+      "Pain": 70.0,
+      "Peripheral edema": 75.0,
+      "Pruritus": 28.0,
+      "Skin pain": 48.0
+    },
+    "sle": {
+      "Abdominal pain or discomfort": 32.0,
+      "Chest pain": 35.0,
+      "Dyspnea": 28.0,
+      "Edema or swelling": 70.0,
+      "Fatigue": 85.0,
+      "Fever": 45.0,
+      "Headache": 48.0,
+      "Hemoptysis": 3.0,
+      "Lymphadenopathy": 35.0,
+      "Malaise": 82.0,
+      "Muscle weakness": 35.0,
+      "Nausea": 28.0,
+      "Oral lesion": 35.0,
+      "Oral ulcer": 38.0,
+      "Pain": 90.0,
+      "Paresthesia": 25.0,
+      "Peripheral edema": 30.0,
+      "Rash": 70.0,
+      "Seizure": 5.0,
+      "Shortness of breath": 30.0,
+      "Skin rash": 73.0,
+      "Unintentional weight loss": 40.0,
+      "Vomiting": 14.0,
+      "Wrist pain": 60.0
+    },
+    "tuberculosis": {
+      "Chest pain": 38.0,
+      "Chills": 45.0,
+      "Cough": 80.0,
+      "Decreased appetite": 70.0,
+      "Excessive sweating": 58.0,
+      "Fatigue": 75.0,
+      "Fever": 73.0,
+      "Hemoptysis": 27.0,
+      "Pain": 55.0,
+      "Unintentional weight loss": 75.0
+    },
+    "unstable angina": {
+      "Anxiety": 65.0,
+      "Arm pain": 40.0,
+      "Back pain": 22.0,
+      "Chest pain": 90.0,
+      "Dizziness or lightheadedness": 22.0,
+      "Dyspnea": 48.0,
+      "Excessive sweating": 30.0,
+      "Facial pain": 18.0,
+      "Jaw pain": 20.0,
+      "Nausea": 20.0,
+      "Pain": 92.0,
+      "Shortness of breath": 50.0,
+      "Vomiting": 8.0
+    },
+    "stable angina": {
+      "Anxiety": 42.0,
+      "Arm pain": 40.0,
+      "Chest pain": 92.0,
+      "Dizziness or lightheadedness": 18.0,
+      "Dyspnea": 48.0,
+      "Excessive sweating": 20.0,
+      "Fatigue": 40.0,
+      "Nausea": 15.0,
+      "Neck pain": 24.0,
+      "Pain": 90.0,
+      "Shortness of breath": 45.0,
+      "Shoulder pain": 35.0
+    },
+    "ebola": {
+      "Abdominal pain or discomfort": 62.0,
+      "Abnormal bleeding": 40.0,
+      "Bruising or ecchymosis": 20.0,
+      "Decreased appetite": 78.0,
+      "Diarrhea": 72.0,
+      "Eye redness": 50.0,
+      "Fatigue": 85.0,
+      "Fever": 90.0,
+      "Headache": 60.0,
+      "Myalgia": 70.0,
+      "Pain": 90.0,
+      "Rash": 25.0,
+      "Skin rash": 20.0,
+      "Sore throat": 35.0,
+      "Vomiting": 70.0
+    },
+    "acute otitis media": {
+      "Confusion": 1.0,
+      "Diarrhea": 2.0,
+      "Ear pain": 92.0,
+      "Fever": 22.0,
+      "Headache": 48.0,
+      "Irritability": 25.0,
+      "Nausea": 16.0,
+      "Pain": 92.0,
+      "Vomiting": 5.0
+    },
+    "panic attack": {
+      "Abdominal pain or discomfort": 45.0,
+      "Anxiety": 98.0,
+      "Chest pain": 68.0,
+      "Chills": 42.0,
+      "Dizziness or lightheadedness": 78.0,
+      "Dysphagia": 28.0,
+      "Dyspnea": 80.0,
+      "Excessive sweating": 75.0,
+      "Fear of dying or sense of impending doom": 70.0,
+      "Nausea": 40.0,
+      "Pain": 68.0,
+      "Palpitations": 88.0,
+      "Paresthesia": 55.0,
+      "Presyncope": 70.0,
+      "Sense of impending doom": 75.0,
+      "Shortness of breath": 80.0
+    },
+    "bronchospasm / acute asthma exacerbation": {
+      "Chest pain": 35.0,
+      "Cough": 85.0,
+      "Dizziness or lightheadedness": 30.0,
+      "Dyspnea": 95.0,
+      "Fatigue": 70.0,
+      "Pain": 38.0,
+      "Shortness of breath": 94.0,
+      "Wheezing": 90.0
+    },
+    "bronchitis": {
+      "Chest pain": 52.0,
+      "Cough": 98.0,
+      "Dyspnea": 55.0,
+      "Fever": 35.0,
+      "Hemoptysis": 10.0,
+      "Pain": 68.0,
+      "Pain exacerbated by coughing": 55.0,
+      "Pallor": 5.0,
+      "Rhinorrhea or nasal discharge": 48.0,
+      "Shortness of breath": 50.0,
+      "Sore throat": 40.0
+    },
+    "acute copd exacerbation / infection": {
+      "Anxiety": 65.0,
+      "Confusion": 10.0,
+      "Cough": 90.0,
+      "Dyspnea": 95.0,
+      "Fatigue": 80.0,
+      "Headache": 22.0,
+      "Hemoptysis": 12.0,
+      "Shortness of breath": 95.0,
+      "Wheezing": 75.0
+    },
+    "pulmonary embolism": {
+      "Back pain": 15.0,
+      "Chest pain": 65.0,
+      "Cough": 38.0,
+      "Dyspnea": 80.0,
+      "Hemoptysis": 17.0,
+      "Loss of consciousness": 13.0,
+      "Pain": 75.0,
+      "Palpitations": 22.0,
+      "Shortness of breath": 80.0,
+      "Syncope": 14.0
+    },
+    "urti": {
+      "Chest pain": 20.0,
+      "Confusion": 2.0,
+      "Cough": 70.0,
+      "Dizziness or lightheadedness": 22.0,
+      "Dyspnea": 10.0,
+      "Facial pain": 35.0,
+      "Fatigue": 73.0,
+      "Fever": 25.0,
+      "Headache": 60.0,
+      "Hoarseness": 30.0,
+      "Lymphadenopathy": 35.0,
+      "Nasal congestion": 80.0,
+      "Pain": 80.0,
+      "Rhinorrhea or nasal discharge": 80.0,
+      "Shortness of breath": 12.0,
+      "Sore throat": 65.0,
+      "Stridor": 1.0,
+      "Wheezing": 12.0
+    },
+    "influenza": {
+      "Back pain": 52.0,
+      "Chest pain": 35.0,
+      "Chills": 80.0,
+      "Cough": 88.0,
+      "Excessive sweating": 60.0,
+      "Excessive tearing": 35.0,
+      "Eye pain": 38.0,
+      "Eye redness": 25.0,
+      "Facial flushing": 42.0,
+      "Fatigue": 90.0,
+      "Fever": 82.0,
+      "Headache": 78.0,
+      "Loss of smell": 22.0,
+      "Malaise": 90.0,
+      "Myalgia": 80.0,
+      "Nausea": 23.0,
+      "Pain": 94.0,
+      "Rhinorrhea or nasal discharge": 68.0,
+      "Sore throat": 62.0,
+      "Vomiting": 10.0,
+      "Wheezing": 20.0
+    },
+    "pneumonia": {
+      "Chest pain": 45.0,
+      "Chills": 60.0,
+      "Confusion": 15.0,
+      "Cough": 88.0,
+      "Diarrhea": 10.0,
+      "Dyspnea": 75.0,
+      "Fatigue": 82.0,
+      "Fever": 75.0,
+      "Malaise": 82.0,
+      "Nausea": 24.0,
+      "Pain": 65.0,
+      "Pain exacerbated by coughing": 50.0,
+      "Shortness of breath": 72.0,
+      "Vomiting": 15.0
+    },
+    "acute rhinosinusitis": {
+      "Cough": 55.0,
+      "Ear pain": 30.0,
+      "Eye pain": 48.0,
+      "Facial pain": 75.0,
+      "Fatigue": 60.0,
+      "Fever": 32.0,
+      "Headache": 70.0,
+      "Loss of smell": 65.0,
+      "Nasal congestion": 90.0,
+      "Oral pain": 28.0,
+      "Pain": 85.0,
+      "Rhinorrhea or nasal discharge": 90.0,
+      "Sore throat": 40.0,
+      "Taste disturbance": 50.0
+    },
+    "chronic rhinosinusitis": {
+      "Cough": 48.0,
+      "Ear pain": 28.0,
+      "Facial pain": 65.0,
+      "Fatigue": 60.0,
+      "Headache": 65.0,
+      "Jaw pain": 18.0,
+      "Loss of smell": 65.0,
+      "Nasal congestion": 88.0,
+      "Nausea": 10.0,
+      "Oral pain": 24.0,
+      "Pain": 65.0,
+      "Rhinorrhea or nasal discharge": 83.0,
+      "Sore throat": 40.0,
+      "Taste disturbance": 48.0
+    },
+    "bronchiolitis": {
+      "Chills": 25.0,
+      "Cough": 92.0,
+      "Decreased appetite": 52.0,
+      "Dyspnea": 80.0,
+      "Excessive sweating": 20.0,
+      "Fatigue": 70.0,
+      "Fever": 35.0,
+      "Irritability": 20.0,
+      "Nasal congestion": 75.0,
+      "Rhinorrhea or nasal discharge": 60.0,
+      "Shortness of breath": 80.0,
+      "Wheezing": 60.0
+    },
+    "pulmonary neoplasm": {
+      "Chest pain": 32.0,
+      "Cough": 65.0,
+      "Decreased appetite": 45.0,
+      "Dysphagia": 6.0,
+      "Dyspnea": 60.0,
+      "Edema or swelling": 15.0,
+      "Facial swelling": 4.0,
+      "Fatigue": 65.0,
+      "Hemoptysis": 27.0,
+      "Hoarseness": 12.0,
+      "Pain": 48.0,
+      "Shortness of breath": 58.0,
+      "Unintentional weight loss": 48.0,
+      "Wheezing": 20.0
+    },
+    "possible nstemi / stemi": {
+      "Abdominal bloating or distension": 8.0,
+      "Arm pain": 45.0,
+      "Chest pain": 85.0,
+      "Choking sensation": 15.0,
+      "Dyspnea": 50.0,
+      "Excessive sweating": 50.0,
+      "Facial pain": 20.0,
+      "Heartburn": 25.0,
+      "Jaw pain": 20.0,
+      "Loss of consciousness": 5.0,
+      "Nausea": 40.0,
+      "Neck pain": 22.0,
+      "Pain": 85.0,
+      "Pallor": 28.0,
+      "Palpitations": 25.0,
+      "Shortness of breath": 52.0,
+      "Syncope": 4.0,
+      "Vomiting": 18.0
+    },
+    "sarcoidosis": {
+      "Chest pain": 35.0,
+      "Cough": 55.0,
+      "Dizziness or lightheadedness": 20.0,
+      "Dyspnea": 52.0,
+      "Edema or swelling": 28.0,
+      "Excessive sweating": 22.0,
+      "Excessive tearing": 11.0,
+      "Eye pain": 16.0,
+      "Eye redness": 18.0,
+      "Fatigue": 75.0,
+      "Fever": 22.0,
+      "Headache": 20.0,
+      "Lymphadenopathy": 80.0,
+      "Malaise": 58.0,
+      "Pain": 60.0,
+      "Painful rash": 16.0,
+      "Palpitations": 15.0,
+      "Paresthesia": 15.0,
+      "Pruritus": 18.0,
+      "Rash": 27.0,
+      "Seizure": 2.0,
+      "Shortness of breath": 52.0,
+      "Skin lesion": 25.0,
+      "Skin rash": 25.0,
+      "Unintentional weight loss": 25.0,
+      "Wheezing": 18.0
+    },
+    "pancreatic neoplasm": {
+      "Abdominal pain or discomfort": 78.0,
+      "Back pain": 40.0,
+      "Dark urine": 53.0,
+      "Decreased appetite": 75.0,
+      "Fatigue": 75.0,
+      "Nausea": 46.0,
+      "Pain": 78.0,
+      "Pale or clay-colored stool": 35.0,
+      "Pruritus": 32.0,
+      "Unintentional weight loss": 78.0,
+      "Vomiting": 30.0
+    },
+    "acute pulmonary edema": {
+      "Anxiety": 88.0,
+      "Cough": 75.0,
+      "Dyspnea": 98.0,
+      "Edema or swelling": 62.0,
+      "Excessive sweating": 65.0,
+      "Hemoptysis": 30.0,
+      "Orthopnea": 90.0,
+      "Pallor": 65.0,
+      "Paroxysmal nocturnal dyspnea": 52.0,
+      "Peripheral edema": 55.0,
+      "Shortness of breath": 98.0,
+      "Speech difficulty": 75.0,
+      "Wheezing": 35.0
+    },
+    "pericarditis": {
+      "Abdominal pain or discomfort": 14.0,
+      "Arm pain": 22.0,
+      "Chest pain": 92.0,
+      "Chills": 30.0,
+      "Cough": 35.0,
+      "Fever": 45.0,
+      "Pain": 92.0,
+      "Pain exacerbated by coughing": 78.0,
+      "Pain relieved by leaning forward": 75.0,
+      "Shoulder pain": 55.0
+    }
+  },
+  "risk_factor_to_diseases": {
+    "Allergen exposure": {
+      "allergic sinusitis": 5.0,
+      "anaphylaxis": 0.15,
+      "bronchospasm / acute asthma exacerbation": 2.5,
+      "chronic rhinosinusitis": 10.0
+    },
+    "Daycare or childcare exposure": {
+      "acute otitis media": 0.025,
+      "acute rhinosinusitis": 1.2
+    },
+    "Ebola virus exposure": {
+      "ebola": 5.0
+    },
+    "Exposure to infectious illness": {
+      "acute copd exacerbation / infection": 0.5,
+      "acute rhinosinusitis": 5.5,
+      "bronchiolitis": 0.03,
+      "bronchitis": 3.0,
+      "chagas": 0.1,
+      "epiglottitis": 0.0004,
+      "guillain-barré syndrome": 0.0018,
+      "influenza": 1.2,
+      "myocarditis": 0.008,
+      "pericarditis": 0.0045,
+      "sarcoidosis": 0.045,
+      "tuberculosis": 0.12,
+      "urti": 18.0,
+      "viral pharyngitis": 4.0
+    },
+    "Food allergen exposure": {
+      "anaphylaxis": 15.0
+    },
+    "HIV exposure": {
+      "hiv (initial infection)": 0.5
+    },
+    "Occupational exposure": {
+      "inguinal hernia": 2.2,
+      "pancreatic neoplasm": 0.032,
+      "pulmonary neoplasm": 0.35,
+      "sarcoidosis": 0.075,
+      "tuberculosis": 0.35
+    },
+    "Pertussis exposure": {
+      "whooping cough": 10.0
+    },
+    "Secondhand smoke exposure": {
+      "acute laryngitis": 0.25,
+      "acute otitis media": 0.012,
+      "acute rhinosinusitis": 0.85,
+      "bronchiolitis": 0.0045,
+      "pulmonary neoplasm": 0.1
+    },
+    "Family history of allergy": {
+      "allergic sinusitis": 5.5
+    },
+    "Family history of anemia": {
+      "anemia": 18.0
+    },
+    "Family history of asthma": {
+      "allergic sinusitis": 12.0
+    },
+    "Family history of cardiovascular disease": {
+      "possible nstemi / stemi": 0.006,
+      "unstable angina": 0.005
+    },
+    "Family history of eczema": {
+      "allergic sinusitis": 6.8
+    },
+    "Family history of headache disorder": {
+      "cluster headache": 0.1
+    },
+    "Family history of lung cancer": {
+      "pulmonary neoplasm": 0.6
+    },
+    "Family history of myasthenia gravis": {
+      "myasthenia gravis": 0.25
+    },
+    "Family history of pancreatic cancer": {
+      "pancreatic neoplasm": 0.2
+    },
+    "Family history of pneumothorax": {
+      "spontaneous pneumothorax": 0.0035
+    },
+    "Family history of psychiatric disorder": {
+      "panic attack": 5.0
+    },
+    "Caffeine consumption": {
+      "atrial fibrillation": 2.0,
+      "gerd": 20.0,
+      "panic attack": 1.5,
+      "psvt": 0.225,
+      "pulmonary embolism": 0.005
+    },
+    "Excessive alcohol use": {
+      "acute laryngitis": 0.14,
+      "anemia": 15.0,
+      "atrial fibrillation": 3.0,
+      "boerhaave": 0.0001,
+      "cluster headache": 0.15,
+      "pancreatic neoplasm": 0.04,
+      "panic attack": 3.5,
+      "pneumonia": 0.085,
+      "possible nstemi / stemi": 0.0105,
+      "psvt": 0.3,
+      "pulmonary embolism": 0.018,
+      "pulmonary neoplasm": 0.3,
+      "tuberculosis": 0.1
+    },
+    "Intravenous drug use": {
+      "hiv (initial infection)": 0.06,
+      "tuberculosis": 0.3
+    },
+    "Physical exercise": {
+      "atrial fibrillation": 1.5,
+      "bronchospasm / acute asthma exacerbation": 4.0,
+      "cluster headache": 0.08,
+      "inguinal hernia": 1.8,
+      "larygospasm": 0.0003
+    },
+    "Stimulant use": {
+      "cluster headache": 0.15,
+      "epiglottitis": 0.0002,
+      "psvt": 0.35,
+      "spontaneous pneumothorax": 0.0015
+    },
+    "Tobacco smoking": {
+      "acute copd exacerbation / infection": 0.35,
+      "acute laryngitis": 0.12,
+      "acute rhinosinusitis": 0.9,
+      "atrial fibrillation": 2.8,
+      "bronchiectasis": 0.6,
+      "bronchospasm / acute asthma exacerbation": 0.32,
+      "cluster headache": 0.18,
+      "epiglottitis": 0.0001,
+      "gerd": 24.0,
+      "pancreatic neoplasm": 0.05,
+      "pneumonia": 0.095,
+      "possible nstemi / stemi": 0.012,
+      "psvt": 0.26,
+      "pulmonary neoplasm": 0.4,
+      "spontaneous pneumothorax": 0.003,
+      "stable angina": 4.8,
+      "unstable angina": 0.0025
+    },
+    "Unhealthy diet": {
+      "acute pulmonary edema": 0.002,
+      "pancreatic neoplasm": 0.04,
+      "possible nstemi / stemi": 0.008
+    },
+    "Unprotected sexual intercourse": {
+      "hiv (initial infection)": 0.012
+    },
+    "Anxiety disorder": {
+      "larygospasm": 0.025,
+      "panic attack": 20.0
+    },
+    "Asthma": {
+      "bronchiectasis": 2.0,
+      "bronchospasm / acute asthma exacerbation": 1.2,
+      "chronic rhinosinusitis": 26.0,
+      "larygospasm": 0.0005,
+      "spontaneous pneumothorax": 0.0018
+    },
+    "Chronic kidney disease": {
+      "acute pulmonary edema": 0.02,
+      "atrial fibrillation": 15.0,
+      "pneumonia": 0.15
+    },
+    "Chronic obstructive pulmonary disease": {
+      "acute copd exacerbation / infection": 3.5,
+      "bronchiectasis": 29.0,
+      "bronchospasm / acute asthma exacerbation": 1.8,
+      "spontaneous pneumothorax": 0.004
+    },
+    "Congenital heart disease": {
+      "psvt": 2.2
+    },
+    "Cystic fibrosis": {
+      "acute rhinosinusitis": 6.0,
+      "bronchiectasis": 92.0,
+      "chronic rhinosinusitis": 80.0,
+      "spontaneous pneumothorax": 0.028
+    },
+    "Deviated nasal septum": {
+      "acute rhinosinusitis": 0.5,
+      "chronic rhinosinusitis": 12.0
+    },
+    "Diabetes mellitus": {
+      "atrial fibrillation": 6.0,
+      "gerd": 26.0,
+      "localized edema": 11.0,
+      "pancreatic neoplasm": 0.11,
+      "pneumonia": 0.075,
+      "possible nstemi / stemi": 0.02,
+      "stable angina": 7.5,
+      "tuberculosis": 0.012,
+      "unstable angina": 0.006
+    },
+    "Dyslipidemia": {
+      "possible nstemi / stemi": 0.012,
+      "stable angina": 5.0,
+      "unstable angina": 0.0075
+    },
+    "Endocrine disorder": {
+      "myasthenia gravis": 0.038
+    },
+    "Food allergy": {
+      "anaphylaxis": 0.0015
+    },
+    "Gastroesophageal reflux disease": {
+      "acute laryngitis": 0.2,
+      "chronic rhinosinusitis": 10.5,
+      "larygospasm": 0.025
+    },
+    "HIV infection": {
+      "chronic rhinosinusitis": 13.0,
+      "pulmonary neoplasm": 0.2,
+      "tuberculosis": 2.0
+    },
+    "Heart failure": {
+      "acute pulmonary edema": 0.06,
+      "atrial fibrillation": 33.0,
+      "pneumonia": 0.35
+    },
+    "History of atopic or allergic conditions": {
+      "acute laryngitis": 0.25,
+      "acute otitis media": 0.028,
+      "acute rhinosinusitis": 1.2,
+      "anaphylaxis": 0.0002,
+      "bronchiectasis": 0.45,
+      "chronic rhinosinusitis": 14.0
+    },
+    "History of chronic obstructive pulmonary disease": {
+      "bronchiectasis": 20.0,
+      "bronchospasm / acute asthma exacerbation": 2.2,
+      "spontaneous pneumothorax": 0.0035
+    },
+    "History of deep vein thrombosis": {
+      "pulmonary embolism": 0.22
+    },
+    "History of hospitalization": {
+      "pneumonia": 0.15
+    },
+    "History of malignancy": {
+      "anemia": 19.0,
+      "bronchiectasis": 0.75,
+      "localized edema": 7.5,
+      "spontaneous pneumothorax": 0.0022
+    },
+    "History of myocardial infarction": {
+      "acute pulmonary edema": 0.016,
+      "atrial fibrillation": 12.0
+    },
+    "History of pancreatitis": {
+      "pancreatic neoplasm": 0.32
+    },
+    "History of pneumonia": {
+      "spontaneous pneumothorax": 0.0018
+    },
+    "History of pneumothorax": {
+      "spontaneous pneumothorax": 0.04
+    },
+    "History of preterm birth": {
+      "bronchiolitis": 0.003,
+      "inguinal hernia": 2.0
+    },
+    "History of recent surgery": {
+      "anemia": 38.0
+    },
+    "History of recent viral infection": {
+      "acute copd exacerbation / infection": 1.1,
+      "acute laryngitis": 3.5,
+      "acute rhinosinusitis": 6.5,
+      "guillain-barré syndrome": 0.0012,
+      "myocarditis": 0.015,
+      "pericarditis": 0.012,
+      "pneumonia": 1.2,
+      "viral pharyngitis": 3.0
+    },
+    "History of upper respiratory tract infection": {
+      "acute copd exacerbation / infection": 1.5,
+      "acute laryngitis": 2.5,
+      "acute otitis media": 0.35,
+      "acute rhinosinusitis": 5.0,
+      "chronic rhinosinusitis": 7.0,
+      "pericarditis": 0.007,
+      "pneumonia": 0.65,
+      "viral pharyngitis": 1.2
+    },
+    "Hypertension": {
+      "acute pulmonary edema": 0.0035,
+      "atrial fibrillation": 4.0,
+      "possible nstemi / stemi": 0.0065,
+      "stable angina": 6.0,
+      "unstable angina": 0.004
+    },
+    "Hyperthyroidism": {
+      "atrial fibrillation": 12.0
+    },
+    "Immunocompromised state": {
+      "acute laryngitis": 0.21,
+      "acute rhinosinusitis": 1.5,
+      "bronchiectasis": 1.5,
+      "bronchiolitis": 0.06,
+      "epiglottitis": 0.0003,
+      "pneumonia": 0.4,
+      "tuberculosis": 0.12,
+      "urti": 6.5
+    },
+    "Inflammatory bowel disease": {
+      "bronchiectasis": 0.4
+    },
+    "Metastatic cancer": {
+      "anemia": 65.0,
+      "spontaneous rib fracture": 0.8
+    },
+    "Nasal polyps": {
+      "acute rhinosinusitis": 5.0,
+      "chronic rhinosinusitis": 95.0
+    },
+    "Obesity": {
+      "atrial fibrillation": 3.2,
+      "gerd": 28.0,
+      "influenza": 0.18,
+      "inguinal hernia": 1.6,
+      "pancreatic neoplasm": 0.048,
+      "possible nstemi / stemi": 0.005,
+      "stable angina": 4.2
+    },
+    "Obstructive sleep apnea": {
+      "atrial fibrillation": 5.0
+    },
+    "Osteoporosis": {
+      "spontaneous rib fracture": 0.025
+    },
+    "Peripheral vascular disease": {
+      "localized edema": 20.0
+    },
+    "Prolonged immobility": {
+      "pulmonary embolism": 0.8
+    },
+    "Rheumatoid arthritis": {
+      "bronchiectasis": 3.0,
+      "myasthenia gravis": 0.075
+    },
+    "Underweight": {
+      "spontaneous pneumothorax": 0.0025
+    },
+    "Valvular heart disease": {
+      "acute pulmonary edema": 0.025,
+      "anemia": 23.0,
+      "atrial fibrillation": 25.0
+    },
+    "Recent travel": {
+      "cluster headache": 0.07,
+      "pulmonary embolism": 0.015,
+      "tuberculosis": 0.04
+    }
+  }
+}
